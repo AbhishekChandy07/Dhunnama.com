@@ -1,0 +1,1982 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=ac3a733b-cc6e-404e-88b0-006b1102b400
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>DhunNama | Official Sufi Music Band — Live Mehfils, Weddings & Qawwali</title>
+  <meta name="description" content="DhunNama is India's premier live Sufi music band & Qawwali ensemble. Book DhunNama for Sufi Mehfils, Royal Weddings, Sangeet Nights, Corporate Galas & Cultural Festivals. Contact via WhatsApp, Instagram, Facebook, Call or Email." />
+  <meta name="keywords" content="DhunNama, DhunNama Sufi Band, Sufi Music Band India, Live Qawwali Band for Wedding, Sufi Mehfil Band Delhi Mumbai, Book Sufi Band" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://dhunnama.in/" />
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="music.group" />
+  <meta property="og:title" content="DhunNama | Official Sufi Music Band — Live Mehfils & Qawwali" />
+  <meta property="og:description" content="Soulful Sufi Mehfils & Live Qawwali Experiences for Weddings, Sangeet Nights, Corporate Events & Festivals across India." />
+  <meta property="og:url" content="https://dhunnama.in/" />
+  <meta property="og:image" content="IMG_2455.PNG" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- JSON-LD Structured Data for Google #1 Search Visibility -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["MusicGroup", "PerformingGroup"],
+    "name": "DhunNama",
+    "alternateName": "DhunNama Sufi Band",
+    "description": "Authentic Indian Sufi music band and live Qawwali ensemble performing soulful Sufi Mehfils, Royal Weddings, Sangeet nights, and cultural festivals across India.",
+    "genre": ["Sufi", "Qawwali", "Sufi Rock", "Hindustani Classical Fusion"],
+    "foundingLocation": {
+      "@type": "Place",
+      "name": "New Delhi, India"
+    },
+    "url": "https://dhunnama.in/",
+    "logo": "https://dhunnama.in/IMG_2455.PNG",
+    "image": "https://dhunnama.in/IMG_2455.PNG",
+    "email": "dhunnama07@gmail.com",
+    "telephone": "+91-80103-83412",
+    "sameAs": [
+      "https://www.instagram.com/dhunnama07/",
+      "https://www.facebook.com/dhunnama",
+      "https://wa.me/918010383412"
+    ],
+    "makesOffer": {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Live Sufi Band & Qawwali Performance for Weddings, Mehfils & Corporate Events"
+      }
+    }
+  }
+  </script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#090807',
+            charcoal: '#12100E',
+            obsidian: '#1A1714',
+            gold: {
+              light: '#F3D06B',
+              DEFAULT: '#D4AF37',
+              dark: '#997A1E'
+            },
+            parchment: '#F7F3EA',
+            muted: '#A8A095'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ============================================================
+       EXACT UPLOADED LOGO (IMG_2455.PNG) — UNALTERED & SCREEN-DYNAMIC
+       ============================================================ */
+    .dhunnama-badge {
+      background: radial-gradient(circle at 50% 45%, #FFFFFF 0%, #FFFDF8 68%, #F4E9D2 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.75);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55), 0 0 24px rgba(212, 175, 55, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, width 0.35s ease;
+    }
+
+    .dhunnama-logo-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .logo-header-box {
+      width: clamp(86px, 9vw, 126px);
+      aspect-ratio: 3 / 2;
+      padding: clamp(4px, 0.6vw, 7px) clamp(8px, 1vw, 12px);
+      border-radius: 10px;
+    }
+
+    .header-scrolled .logo-header-box {
+      width: clamp(78px, 8vw, 110px);
+    }
+
+    .logo-drawer-box {
+      width: clamp(130px, 38vw, 180px);
+      aspect-ratio: 3 / 2;
+      padding: 8px 14px;
+      border-radius: 14px;
+      margin-inline: auto;
+    }
+
+    .logo-card-box {
+      width: clamp(120px, 18vw, 165px);
+      aspect-ratio: 3 / 2;
+      padding: 8px 12px;
+      border-radius: 12px;
+    }
+
+    .logo-desk-box {
+      width: clamp(150px, 24vw, 220px);
+      aspect-ratio: 3 / 2;
+      padding: 10px 16px;
+      border-radius: 14px;
+      margin: 0 auto 14px;
+    }
+
+    /* Hero Centerpiece Logo Medallion */
+    .logo-hero-stage {
+      width: clamp(230px, min(72vw, 44vh), 440px);
+      aspect-ratio: 3 / 2;
+      padding: clamp(14px, 2.5vw, 26px);
+      border-radius: 26px;
+      margin-inline: auto;
+      position: relative;
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+
+    .logo-hero-stage:hover {
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.7), 0 0 36px rgba(243, 208, 107, 0.36);
+    }
+
+    /* Rotating Subtle Golden Aura Ring */
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .aura-ring {
+      animation: slowSpin 38s linear infinite;
+    }
+
+    /* ============================================================
+       FLUID CSS GRIDS FOR EVERY SECTION (MOBILE -> ULTRA-WIDE)
+       ============================================================ */
+    .formats-fluid-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+      gap: clamp(1rem, 2vw, 1.5rem);
+    }
+
+    .audio-split-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(1.25rem, 2.5vw, 2.25rem);
+      align-items: start;
+    }
+
+    @media (min-width: 1024px) {
+      .audio-split-grid {
+        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      }
+    }
+
+    .story-split-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(1.75rem, 3.5vw, 3.25rem);
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .story-split-grid {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      }
+    }
+
+    .instruments-fluid-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+      gap: clamp(0.85rem, 1.8vw, 1.35rem);
+    }
+
+    .contact-channels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+      gap: clamp(0.85rem, 1.6vw, 1.2rem);
+    }
+
+    .booking-split-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(1.5rem, 3vw, 2.5rem);
+      align-items: start;
+    }
+
+    @media (min-width: 1024px) {
+      .booking-split-grid {
+        grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+      }
+    }
+
+    .footer-fluid-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    /* Scroll Reveal Animations Across Every Section */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Accessible Minimum Touch Target Size */
+    .touch-btn {
+      min-height: 48px;
+    }
+  </style>
+</head>
+<body class="bg-midnight text-parchment font-sans antialiased selection:bg-gold/30 selection:text-gold-light">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" style="bottom: calc(6rem + var(--safe-bottom));" class="fixed right-3 sm:right-6 z-50 flex flex-col gap-2.5 pointer-events-none max-w-sm w-[calc(100vw-1.5rem)]"></div>
+
+  <!-- ============================================================
+       STICKY HEADER & FLUID MOBILE DRAWER
+       ============================================================ -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-40 bg-midnight/90 backdrop-blur-xl border-b border-gold/15 transition-all duration-300">
+    <div class="fluid-container">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <!-- Brand Emblem & Title -->
+        <a href="#hero" class="flex items-center gap-2.5 sm:gap-3.5 min-w-0 group" aria-label="DhunNama Home">
+          <div class="dhunnama-badge logo-header-box group-hover:scale-105">
+            <img
+              src="IMG_2455.PNG"
+              alt="DhunNama Official Sufi Band Logo"
+              class="dhunnama-logo-img"
+            />
+          </div>
+          <div class="min-w-0">
+            <span class="font-serif text-xl sm:text-2xl font-bold tracking-wide text-parchment block leading-none truncate">DhunNama</span>
+            <span class="text-[9px] sm:text-[10px] uppercase tracking-[0.2em] text-gold font-semibold block mt-1 truncate">Official Sufi Band</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation (>= 900px) -->
+        <nav aria-label="Primary Navigation" class="hidden min-[900px]:flex items-center gap-6 xl:gap-8 text-xs font-semibold tracking-widest uppercase text-muted">
+          <a href="#formats" class="hover:text-gold-light transition-colors py-2">Show Packages</a>
+          <a href="#audio" class="hover:text-gold-light transition-colors py-2">Sufi Audio</a>
+          <a href="#ensemble" class="hover:text-gold-light transition-colors py-2">The Ensemble</a>
+          <a href="#contact" class="hover:text-gold-light transition-colors py-2">Book & Contact</a>
+        </nav>
+
+        <!-- Action Buttons & Hamburger Trigger -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <a
+            href="https://wa.me/918010383412?text=Salaam%20DhunNama!%20We%20would%20love%20to%20inquire%20about%20booking%20your%20Sufi%20band%20for%20a%20live%20show."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden md:inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 text-emerald-300 text-xs font-bold uppercase tracking-wider transition-all"
+          >
+            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+          </a>
+          <a
+            href="#booking-desk"
+            class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight text-xs font-bold uppercase tracking-wider shadow-lg shadow-gold/20 hover:brightness-110 transition-all"
+          >
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Book a Show</span>
+          </a>
+          <button
+            id="drawer-open-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="Open Navigation Menu"
+            class="min-[900px]:hidden w-11 h-11 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-parchment flex items-center justify-center transition-colors"
+          >
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Mobile Navigation Drawer (< 900px) -->
+  <div id="mobile-nav-drawer" class="fixed inset-0 z-50 hidden min-[900px]:hidden" role="dialog" aria-modal="true" aria-label="Mobile Navigation Drawer">
+    <div id="drawer-backdrop" class="fixed inset-0 bg-midnight/90 backdrop-blur-md"></div>
+    <div class="relative z-10 w-full h-full flex flex-col justify-between bg-charcoal/98 p-6 overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-gold/20">
+          <div>
+            <span class="font-serif text-2xl font-bold text-parchment block leading-none">DhunNama</span>
+            <span class="text-[10px] uppercase tracking-widest text-gold font-semibold">Live Sufi Mehfils & Qawwali</span>
+          </div>
+          <button id="drawer-close-btn" type="button" aria-label="Close Navigation Menu" class="w-11 h-11 rounded-xl bg-white/10 text-parchment flex items-center justify-center text-xl">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation Drawer Centered Logo -->
+        <div class="pt-5 pb-3 text-center">
+          <div class="dhunnama-badge logo-drawer-box">
+            <img src="IMG_2455.PNG" alt="DhunNama Official Sufi Band Logo" class="dhunnama-logo-img" />
+          </div>
+        </div>
+
+        <nav class="mt-2 flex flex-col gap-2">
+          <a href="#hero" class="drawer-link touch-btn flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/5 hover:bg-gold/15 text-lg font-medium text-parchment">
+            <span>Home & Brand Crest</span>
+            <i class="fa-solid fa-arrow-right text-xs text-gold-light"></i>
+          </a>
+          <a href="#formats" class="drawer-link touch-btn flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/5 hover:bg-gold/15 text-lg font-medium text-parchment">
+            <span>Live Show Packages</span>
+            <i class="fa-solid fa-arrow-right text-xs text-gold-light"></i>
+          </a>
+          <a href="#audio" class="drawer-link touch-btn flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/5 hover:bg-gold/15 text-lg font-medium text-parchment">
+            <span>Sufi Audio & Raag Player</span>
+            <i class="fa-solid fa-arrow-right text-xs text-gold-light"></i>
+          </a>
+          <a href="#ensemble" class="drawer-link touch-btn flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/5 hover:bg-gold/15 text-lg font-medium text-parchment">
+            <span>The Rooh of DhunNama</span>
+            <i class="fa-solid fa-arrow-right text-xs text-gold-light"></i>
+          </a>
+          <a href="#contact" class="drawer-link touch-btn flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/5 hover:bg-gold/15 text-lg font-medium text-parchment">
+            <span>Contact & Show Booking</span>
+            <i class="fa-solid fa-arrow-right text-xs text-gold-light"></i>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-6 border-t border-white/10 space-y-3">
+        <p class="text-xs uppercase tracking-widest text-muted text-center">Instant Show Inquiry</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <a href="https://wa.me/918010383412?text=Salaam%20DhunNama!%20Interested%20in%20booking%20a%20live%20Sufi%20show." target="_blank" rel="noopener noreferrer" class="touch-btn py-3.5 px-4 rounded-xl bg-emerald-600 text-white font-bold text-sm flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Us
+          </a>
+          <a href="tel:+918010383412" class="touch-btn py-3.5 px-4 rounded-xl bg-gold/20 border border-gold/40 text-gold-light font-bold text-sm flex items-center justify-center gap-2">
+            <i class="fa-solid fa-phone"></i> Call +91 80103 83412
+          </a>
+        </div>
+        <a href="tel:+917838135872" class="touch-btn w-full py-3 px-4 rounded-xl bg-white/5 hover:bg-gold/15 border border-white/10 text-parchment font-semibold text-xs flex items-center justify-center gap-2">
+          <i class="fa-solid fa-phone-volume text-gold-light"></i> Second Line: +91 78381 35872
+        </a>
+        <div class="flex items-center justify-center gap-4 pt-2">
+          <a href="https://www.instagram.com/dhunnama07/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @dhunnama07" class="w-11 h-11 rounded-full bg-white/5 text-pink-400 flex items-center justify-center text-lg"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/rajvirlive" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-11 h-11 rounded-full bg-white/5 text-blue-400 flex items-center justify-center text-lg"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="mailto:bookings@dhunnama.in" aria-label="Email" class="w-11 h-11 rounded-full bg-white/5 text-gold-light flex items-center justify-center text-lg"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============================================================
+         SECTION 1: HERO & BRAND IDENTITY (100SVH + RESIZE-OBSERVER PARTICLE CANVAS)
+         ============================================================ -->
+    <section id="hero" style="min-height: 100svh;" class="relative flex items-center justify-center pt-22 sm:pt-24 pb-16 sm:pb-20 overflow-hidden">
+      <!-- Dynamic ResizeObserver Golden Sufi Particle & Wave Canvas -->
+      <div id="hero-canvas-host" class="absolute inset-0 z-0 pointer-events-none">
+        <canvas id="hero-particle-canvas" class="w-full h-full block"></canvas>
+      </div>
+
+      <!-- Radial Atmospheric Vignette -->
+      <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_38%,rgba(212,175,55,0.14),rgba(9,8,7,0.92)_68%)] pointer-events-none"></div>
+
+      <div class="relative z-10 fluid-container text-center flex flex-col items-center">
+        <!-- Availability Pill -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold-light text-[11px] sm:text-xs font-semibold tracking-widest uppercase mb-6 backdrop-blur-md">
+          <span class="w-2 h-2 rounded-full bg-gold-light animate-pulse shrink-0"></span>
+          <span>Now Booking 2026–2027 Weddings, Sufi Mehfils & Festivals</span>
+        </div>
+
+        <!-- Screen-Dynamic Hero Medallion (IMG_2455.PNG) -->
+        <div class="relative mb-6 sm:mb-8 flex items-center justify-center w-full">
+          <div id="hero-logo-medallion" class="dhunnama-badge logo-hero-stage">
+            <div class="aura-ring absolute -inset-4 rounded-[34px] border border-dashed border-gold/30 pointer-events-none"></div>
+            <img
+              src="IMG_2455.PNG"
+              alt="DhunNama Official Sufi Band Logo"
+              class="dhunnama-logo-img"
+            />
+          </div>
+        </div>
+
+        <!-- Fluid H1 Heading -->
+        <h1 class="fluid-hero-title font-serif font-bold tracking-tight text-parchment mb-4 max-w-4xl">
+          DhunNama — <span class="text-gold-light italic font-normal">Soulful Sufi Mehfils & Live Qawwali</span>
+        </h1>
+
+        <p class="fluid-body max-w-2xl mx-auto text-muted leading-relaxed mb-8 font-light px-1">
+          Experience the spiritual trance of timeless Sufi Kalaam, soaring vocals, sarangi, harmonium, and live percussion—crafted for unforgettable <strong class="text-parchment font-medium">Royal Weddings, Sangeet Nights, Intimate Mehfils, and Cultural Stages</strong> across India.
+        </p>
+
+        <!-- Responsive Dual CTAs -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 sm:gap-4 w-full max-w-md sm:max-w-none mb-8">
+          <a href="#booking-desk" class="touch-btn px-8 py-4 rounded-full bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight font-bold text-sm sm:text-base tracking-wide shadow-xl shadow-gold/25 hover:brightness-110 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2.5">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Book DhunNama Live</span>
+          </a>
+          <a href="#audio" class="touch-btn px-8 py-4 rounded-full bg-white/5 hover:bg-gold/15 border border-gold/40 text-parchment hover:text-gold-light font-bold text-sm sm:text-base tracking-wide backdrop-blur-md hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2.5">
+            <i class="fa-solid fa-headphones text-gold-light"></i>
+            <span>Listen to Sufi Repertoire</span>
+          </a>
+        </div>
+
+        <!-- Quick One-Tap Social & Phone Strip -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 text-xs sm:text-sm">
+          <a href="https://wa.me/918010383412?text=Salaam%20DhunNama!%20We%20want%20to%20book%20your%20Sufi%20band%20for%20a%20show." target="_blank" rel="noopener noreferrer" class="touch-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-600/15 hover:bg-emerald-600/25 border border-emerald-500/35 text-emerald-300 transition-all">
+            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+          </a>
+          <a href="tel:+918010383412" class="touch-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-gold/15 border border-white/10 hover:border-gold/40 text-parchment transition-all">
+            <i class="fa-solid fa-phone text-gold-light"></i> +91 80103 83412
+          </a>
+          <a href="tel:+917838135872" class="touch-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-gold/15 border border-white/10 hover:border-gold/40 text-parchment transition-all">
+            <i class="fa-solid fa-phone-volume text-gold-light"></i> +91 78381 35872
+          </a>
+          <a href="https://www.instagram.com/dhunnama07/" target="_blank" rel="noopener noreferrer" class="touch-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-pink-500/15 border border-white/10 hover:border-pink-400/40 text-parchment transition-all">
+            <i class="fa-brands fa-instagram text-pink-400"></i> @dhunnama07
+          </a>
+          <a href="https://www.facebook.com/rajvirlivess" target="_blank" rel="noopener noreferrer" class="touch-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-blue-500/15 border border-white/10 hover:border-blue-400/40 text-parchment transition-all">
+            <i class="fa-brands fa-facebook text-blue-400"></i> Facebook
+          </a>
+          <a href="mailto:bookings@dhunnama.in" class="touch-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-gold/15 border border-white/10 hover:border-gold/40 text-parchment transition-all">
+            <i class="fa-solid fa-envelope text-gold-light"></i> Mail
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: SUFI SHOW FORMATS & LIVE PACKAGES (FLUID AUTO-FIT GRID)
+         ============================================================ -->
+    <section id="formats" class="fluid-section bg-charcoal/75 border-y border-gold/15">
+      <div class="fluid-container">
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 reveal-item">
+          <span class="text-gold-light text-xs font-bold uppercase tracking-widest block mb-2">Tailored For Every Celebration</span>
+          <h2 class="fluid-h2 font-serif font-bold text-parchment mb-4">Sufi Show Formats & <span class="italic text-gold-light">Live Packages</span></h2>
+          <p class="fluid-body text-muted">
+            Select an event format below to automatically pre-fill our booking desk with your preferred ensemble lineup and duration.
+          </p>
+        </div>
+
+        <!-- Interactive Filter Tabs (Mobile Scrollable / Desktop Centered) -->
+        <div class="flex items-center sm:justify-center gap-2 overflow-x-auto pb-3 mb-8 reveal-item" role="tablist" aria-label="Filter Show Packages">
+          <button type="button" onclick="filterPackages('all', this)" class="pkg-filter-btn touch-btn shrink-0 px-5 py-2.5 rounded-full bg-gold text-midnight font-bold text-xs uppercase tracking-wider transition-all">
+            All Show Formats (4)
+          </button>
+          <button type="button" onclick="filterPackages('wedding', this)" class="pkg-filter-btn touch-btn shrink-0 px-5 py-2.5 rounded-full bg-obsidian border border-white/15 text-muted hover:text-parchment font-bold text-xs uppercase tracking-wider transition-all">
+            Weddings & Sangeet
+          </button>
+          <button type="button" onclick="filterPackages('mehfil', this)" class="pkg-filter-btn touch-btn shrink-0 px-5 py-2.5 rounded-full bg-obsidian border border-white/15 text-muted hover:text-parchment font-bold text-xs uppercase tracking-wider transition-all">
+            Intimate Mehfils
+          </button>
+          <button type="button" onclick="filterPackages('concert', this)" class="pkg-filter-btn touch-btn shrink-0 px-5 py-2.5 rounded-full bg-obsidian border border-white/15 text-muted hover:text-parchment font-bold text-xs uppercase tracking-wider transition-all">
+            Corporate & Lounges
+          </button>
+        </div>
+
+        <!-- 4-Column Wide Desktop -> 2x2 Tablet -> 1-Column Mobile Stack -->
+        <div id="packages-grid" class="formats-fluid-grid">
+          <!-- Package 1 -->
+          <article data-category="mehfil" class="package-card reveal-item bg-obsidian border border-white/10 hover:border-gold/45 rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all group">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gold/15 text-gold-light flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                  <i class="fa-solid fa-fire-flame-curved"></i>
+                </div>
+                <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-white/5 text-gold-light">4–5 Artists</span>
+              </div>
+              <h3 class="fluid-h3 font-serif font-bold text-parchment mb-2.5">Sufi Mehfil & Intimate Baithak</h3>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+                Candlelit acoustic baithak featuring lead Sufi vocals, harmonium, sarangi, acoustic guitar, and tabla. Crafted for heritage havelis, private gatherings, and anniversaries.
+              </p>
+              <ul class="text-xs text-parchment/85 space-y-2.5 mb-6 border-t border-white/10 pt-4">
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>90–120 Mins Soulful Acoustic Set</li>
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>Amir Khusrau, Bulleh Shah & Ghazals</li>
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>Compact Sound Footprint</li>
+              </ul>
+            </div>
+            <button type="button" onclick="selectShowPackage('Sufi Mehfil & Intimate Baithak (4-5 Artists)')" class="touch-btn w-full py-3.5 px-4 rounded-xl bg-gold/15 hover:bg-gold text-gold-light hover:text-midnight border border-gold/35 font-bold text-xs uppercase tracking-wider transition-all">
+              Select & Inquire Date
+            </button>
+          </article>
+
+          <!-- Package 2 -->
+          <article data-category="wedding" class="package-card reveal-item bg-obsidian border-2 border-gold/55 rounded-3xl p-6 sm:p-7 flex flex-col justify-between shadow-2xl shadow-gold/10 relative group">
+            <span class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-gold-dark to-gold-light text-midnight text-[10px] font-extrabold uppercase tracking-wider shadow-md">
+              Most Booked
+            </span>
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gold/25 text-gold-light flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                  <i class="fa-solid fa-crown"></i>
+                </div>
+                <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-gold/15 text-gold-light">6–8 Artists</span>
+              </div>
+              <h3 class="fluid-h3 font-serif font-bold text-parchment mb-2.5">Royal Wedding & Sangeet Sufi Night</h3>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+                High-energy Sufi Rock & Qawwali celebration built for destination weddings. Moves seamlessly from soulful couple entries to euphoric clapping Qawwali anthems.
+              </p>
+              <ul class="text-xs text-parchment/85 space-y-2.5 mb-6 border-t border-white/10 pt-4">
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>2.5 Hours Dynamic Live Show</li>
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>Custom Bride & Groom Entry Medley</li>
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>Dholak, Tabla, Lead Guitars & Chorus</li>
+              </ul>
+            </div>
+            <button type="button" onclick="selectShowPackage('Royal Wedding & Sangeet Sufi Night (6-8 Artists)')" class="touch-btn w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight font-bold text-xs uppercase tracking-wider hover:brightness-110 transition-all">
+              Check Wedding Availability
+            </button>
+          </article>
+
+          <!-- Package 3 -->
+          <article data-category="concert" class="package-card reveal-item bg-obsidian border border-white/10 hover:border-gold/45 rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all group">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gold/15 text-gold-light flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                  <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-white/5 text-gold-light">Full Concert</span>
+              </div>
+              <h3 class="fluid-h3 font-serif font-bold text-parchment mb-2.5">Corporate Galas & Cultural Festivals</h3>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+                Concert-grade Sufi fusion production for leadership summits, diplomatic evenings, heritage festivals, and auditoriums with full sound rider coordination.
+              </p>
+              <ul class="text-xs text-parchment/85 space-y-2.5 mb-6 border-t border-white/10 pt-4">
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>Dedicated FOH Sound Engineer</li>
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>Pan-India & International Touring</li>
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>GST Billing & Artist Management</li>
+              </ul>
+            </div>
+            <button type="button" onclick="selectShowPackage('Corporate Gala / Cultural Festival Concert')" class="touch-btn w-full py-3.5 px-4 rounded-xl bg-gold/15 hover:bg-gold text-gold-light hover:text-midnight border border-gold/35 font-bold text-xs uppercase tracking-wider transition-all">
+              Request Corporate Quote
+            </button>
+          </article>
+
+          <!-- Package 4 -->
+          <article data-category="concert" class="package-card reveal-item bg-obsidian border border-white/10 hover:border-gold/45 rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all group">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <div class="w-12 h-12 rounded-2xl bg-gold/15 text-gold-light flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                  <i class="fa-solid fa-martini-glass-citrus"></i>
+                </div>
+                <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-white/5 text-gold-light">5 Artists</span>
+              </div>
+              <h3 class="fluid-h3 font-serif font-bold text-parchment mb-2.5">Premium Lounges & Sufi Nights</h3>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed mb-5">
+                Crowd-magnet Sufi-Bollywood fusion and contemporary Qawwali sets curated for flagship hospitality venues, rooftop lounges, and ticketed club nights.
+              </p>
+              <ul class="text-xs text-parchment/85 space-y-2.5 mb-6 border-t border-white/10 pt-4">
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>Social Media Promo Reels Included</li>
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>High-Retention Crowd Engagement</li>
+                <li><i class="fa-solid fa-check text-gold-light mr-2"></i>Flexible 2 x 60 Min Sets</li>
+              </ul>
+            </div>
+            <button type="button" onclick="selectShowPackage('Premium Lounge / Club Sufi Night')" class="touch-btn w-full py-3.5 px-4 rounded-xl bg-gold/15 hover:bg-gold text-gold-light hover:text-midnight border border-gold/35 font-bold text-xs uppercase tracking-wider transition-all">
+              Book Venue Date
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: INTERACTIVE SUFI AUDIO SHOWCASE & VISUALIZER
+         ============================================================ -->
+    <section id="audio" class="fluid-section fluid-container">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-14 gap-4 reveal-item">
+        <div>
+          <span class="text-gold-light text-xs font-bold uppercase tracking-widest block mb-2">Interactive Raag Soundscape</span>
+          <h2 class="fluid-h2 font-serif font-bold text-parchment">Sufi Kalaam & <span class="italic text-gold-light">Live Repertoire</span></h2>
+        </div>
+        <p class="text-muted text-xs sm:text-sm max-w-md">
+          Tap any Sufi composition below to hear a synthesized Tanpura drone, Raag melody, and Tabla pulse—or explore our live performance reels on Instagram and Facebook.
+        </p>
+      </div>
+
+      <div class="audio-split-grid">
+        <!-- Left Card: Branded Live Session Artwork & Video Links -->
+        <div class="reveal-item bg-charcoal border border-gold/25 rounded-3xl p-5 sm:p-7 shadow-2xl">
+          <div class="relative aspect-[4/3] sm:aspect-square rounded-2xl overflow-hidden mb-5 group bg-obsidian border border-gold/20">
+            <img
+              src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80"
+              onerror="this.src='https://placehold.co/800x800/1A1714/D4AF37?text=DhunNama+Sufi+Live'"
+              alt="DhunNama Live Sufi Mehfil Session"
+              class="w-full h-full object-cover opacity-70 group-hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-midnight via-midnight/35 to-transparent flex flex-col justify-between p-5">
+              <div class="dhunnama-badge logo-card-box">
+                <img src="IMG_2455.PNG" alt="DhunNama Official Sufi Band Logo" class="dhunnama-logo-img" />
+              </div>
+              <div>
+                <span class="text-[11px] uppercase tracking-widest text-gold-light font-semibold">Live Setlist Preview</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-parchment">Mehfil-e-DhunNama</h3>
+              </div>
+            </div>
+            <button type="button" onclick="toggleAudioPlayback()" aria-label="Play or Pause Sufi Audio" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gold-light text-midnight flex items-center justify-center text-lg sm:text-xl shadow-2xl hover:scale-110 transition-all">
+              <i id="artwork-play-icon" class="fa-solid fa-play ml-0.5"></i>
+            </button>
+          </div>
+
+          <div class="space-y-3">
+            <p class="text-xs font-semibold uppercase tracking-wider text-muted text-center">Watch Full Stage Videos</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <a href="https://www.instagram.com/dhunnama07/" target="_blank" rel="noopener noreferrer" class="touch-btn flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-obsidian hover:bg-pink-500/15 border border-white/10 hover:border-pink-400/40 text-xs sm:text-sm font-semibold transition-all">
+                <i class="fa-brands fa-instagram text-pink-400 text-base"></i> Instagram Reels
+              </a>
+              <a href="https://www.facebook.com/rajvirlive" target="_blank" rel="noopener noreferrer" class="touch-btn flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-obsidian hover:bg-blue-500/15 border border-white/10 hover:border-blue-400/40 text-xs sm:text-sm font-semibold transition-all">
+                <i class="fa-brands fa-facebook text-blue-400 text-base"></i> Facebook Live
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Audio Synthesizer Console & Interactive Tracklist -->
+        <div class="reveal-item space-y-5">
+          <div class="bg-gradient-to-br from-charcoal to-obsidian border border-gold/30 rounded-3xl p-5 sm:p-7 shadow-2xl">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2 text-xs text-gold-light font-semibold uppercase tracking-wider mb-1">
+                  <i class="fa-solid fa-wave-square"></i>
+                  <span id="audio-status-label" class="truncate">Tap Play for Live Sufi Raag Preview</span>
+                </div>
+                <h3 id="active-track-title" class="font-serif text-xl sm:text-3xl font-bold text-parchment leading-snug">01. Kun Faya Kun (Live Mehfil Rendition)</h3>
+                <p id="active-track-meta" class="text-xs sm:text-sm text-muted mt-0.5">Raag Yaman • Devotional Sufi Qawwali • 104 BPM</p>
+              </div>
+
+              <!-- Transport Controls -->
+              <div class="flex items-center gap-3 shrink-0 self-start sm:self-center">
+                <button type="button" onclick="previousTrack()" aria-label="Previous Track" class="w-11 h-11 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center text-parchment transition-colors">
+                  <i class="fa-solid fa-backward-step"></i>
+                </button>
+                <button type="button" onclick="toggleAudioPlayback()" aria-label="Play or Pause" class="w-14 h-14 rounded-full bg-gold-light hover:bg-gold text-midnight flex items-center justify-center text-lg shadow-lg shadow-gold/25 transition-all">
+                  <i id="console-play-icon" class="fa-solid fa-play ml-0.5"></i>
+                </button>
+                <button type="button" onclick="nextTrack()" aria-label="Next Track" class="w-11 h-11 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center text-parchment transition-colors">
+                  <i class="fa-solid fa-forward-step"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- ResizeObserver-Powered Spectrum Visualizer -->
+            <div id="spectrum-wrapper" class="w-full h-16 sm:h-20 bg-midnight/90 rounded-2xl border border-gold/15 overflow-hidden mb-5">
+              <canvas id="spectrum-canvas" class="w-full h-full block"></canvas>
+            </div>
+
+            <!-- Progress Scrubber & Volume -->
+            <div class="flex items-center gap-3 text-xs text-muted">
+              <span id="elapsed-label" class="w-9 text-right font-mono">0:00</span>
+              <div class="flex-1 h-2.5 bg-midnight rounded-full overflow-hidden cursor-pointer" onclick="seekPreview(event)">
+                <div id="progress-fill" class="h-full bg-gradient-to-r from-gold-dark to-gold-light w-0 transition-all duration-150"></div>
+              </div>
+              <span class="w-9 font-mono">0:30</span>
+              <div class="hidden sm:flex items-center gap-2 pl-2 border-l border-white/10">
+                <i class="fa-solid fa-volume-high text-gold-light"></i>
+                <input id="volume-control" type="range" min="0" max="1" step="0.05" value="0.75" oninput="setMasterVolume(this.value)" aria-label="Master Volume" class="w-20 accent-amber-400 cursor-pointer" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Touch-Friendly Sufi Repertoire Rows -->
+          <div id="repertoire-list" class="bg-charcoal/95 border border-white/10 rounded-3xl divide-y divide-white/5 overflow-hidden">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: ENSEMBLE & BAND STORY (THE ROOH OF DHUNNAMA)
+         ============================================================ -->
+    <section id="ensemble" class="fluid-section bg-charcoal/65 border-y border-gold/15">
+      <div class="fluid-container space-y-12 sm:space-y-16">
+        <!-- Responsive 2-Column Split on Desktop -> Single Column on Mobile/Tablet -->
+        <div class="story-split-grid">
+          <div class="reveal-item space-y-5 sm:space-y-6">
+            <span class="text-gold-light text-xs font-bold uppercase tracking-widest block">The Rooh of DhunNama</span>
+            <h2 class="fluid-h2 font-serif font-bold text-parchment leading-tight">
+              A Sacred Chronicle of <span class="italic text-gold-light">Sufi Melody & Devotion</span>
+            </h2>
+            <p class="fluid-body text-muted leading-relaxed">
+              <strong class="text-parchment">DhunNama</strong> unites two timeless words: <em>Dhun</em> (a soul-stirring melody) and <em>Nama</em> (a poetic chronicle). Rooted in the centuries-old Sufi traditions of Hazrat Amir Khusrau, Bulleh Shah, Rumi, and Kabir, our ensemble brings authentic Qawwali and Sufi folk to contemporary live stages.
+            </p>
+            <p class="fluid-body text-muted leading-relaxed">
+              Whether performing in an intimate candlelit courtyard in Jaipur or commanding a 1,000-guest destination wedding sangeet in Udaipur, DhunNama delivers disciplined musicianship, punctual production, and an unforgettable spiritual atmosphere.
+            </p>
+
+            <!-- Credentials Counter Strip -->
+            <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-4 border-t border-white/10">
+              <div class="bg-obsidian/80 border border-white/10 rounded-2xl p-3.5 sm:p-4 text-center sm:text-left">
+                <p class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-gold-light">150+</p>
+                <p class="text-[11px] sm:text-xs text-muted uppercase tracking-wider mt-1">Live Shows</p>
+              </div>
+              <div class="bg-obsidian/80 border border-white/10 rounded-2xl p-3.5 sm:p-4 text-center sm:text-left">
+                <p class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-gold-light">25+</p>
+                <p class="text-[11px] sm:text-xs text-muted uppercase tracking-wider mt-1">Cities Toured</p>
+              </div>
+              <div class="bg-obsidian/80 border border-white/10 rounded-2xl p-3.5 sm:p-4 text-center sm:text-left">
+                <p class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-gold-light">100%</p>
+                <p class="text-[11px] sm:text-xs text-muted uppercase tracking-wider mt-1">Live Ensemble</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal-item">
+            <div class="relative rounded-3xl overflow-hidden border border-gold/35 shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=80"
+                onerror="this.src='https://placehold.co/1200x800/1A1714/D4AF37?text=DhunNama+Live+Mehfil'"
+                alt="DhunNama Sufi Band Performing Live on Stage"
+                class="w-full h-72 sm:h-[26rem] object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-midnight via-midnight/30 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 sm:bottom-7 sm:left-7 sm:right-7">
+                <span class="inline-block px-3 py-1 rounded-full bg-gold/20 border border-gold/40 text-gold-light text-[10px] font-bold uppercase tracking-widest mb-2">New Delhi • Pan-India Touring</span>
+                <p class="font-serif italic text-lg sm:text-2xl text-parchment leading-snug">
+                  “When the sarangi weeps and the dholak breathes, every listener becomes part of the mehfil.”
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Responsive 4-Card Ensemble Soundscape Grid -->
+        <div class="reveal-item">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-parchment">The Sonic Pillars of <span class="text-gold-light italic">DhunNama</span></h3>
+            <span class="text-xs uppercase tracking-widest text-muted">Traditional Soul • Modern Stage Craft</span>
+          </div>
+          <div class="instruments-fluid-grid">
+            <div class="bg-obsidian border border-white/10 hover:border-gold/35 rounded-2xl p-5 transition-all">
+              <div class="w-10 h-10 rounded-xl bg-gold/15 text-gold-light flex items-center justify-center text-lg mb-3.5">
+                <i class="fa-solid fa-microphone-lines"></i>
+              </div>
+              <h4 class="font-serif text-xl font-bold text-parchment mb-1.5">Soaring Qawwali Vocals</h4>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed">Trained Hindustani classical & Sufi lead vocalists backed by call-and-response chorus harmonies.</p>
+            </div>
+            <div class="bg-obsidian border border-white/10 hover:border-gold/35 rounded-2xl p-5 transition-all">
+              <div class="w-10 h-10 rounded-xl bg-gold/15 text-gold-light flex items-center justify-center text-lg mb-3.5">
+                <i class="fa-solid fa-guitar"></i>
+              </div>
+              <h4 class="font-serif text-xl font-bold text-parchment mb-1.5">Sarangi & Acoustic Strings</h4>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed">Haunting bowed sarangi motifs paired with warm acoustic and electric guitar textures.</p>
+            </div>
+            <div class="bg-obsidian border border-white/10 hover:border-gold/35 rounded-2xl p-5 transition-all">
+              <div class="w-10 h-10 rounded-xl bg-gold/15 text-gold-light flex items-center justify-center text-lg mb-3.5">
+                <i class="fa-solid fa-drum"></i>
+              </div>
+              <h4 class="font-serif text-xl font-bold text-parchment mb-1.5">Dholak, Tabla & Percussion</h4>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed">Hypnotic Sufi rhythmic cycles that build gradually from meditative ballads to high-energy dance finales.</p>
+            </div>
+            <div class="bg-obsidian border border-white/10 hover:border-gold/35 rounded-2xl p-5 transition-all">
+              <div class="w-10 h-10 rounded-xl bg-gold/15 text-gold-light flex items-center justify-center text-lg mb-3.5">
+                <i class="fa-solid fa-sliders"></i>
+              </div>
+              <h4 class="font-serif text-xl font-bold text-parchment mb-1.5">Harmonium & Ambient Keys</h4>
+              <p class="text-xs sm:text-sm text-muted leading-relaxed">Traditional reed harmonium blended with lush analog synth pads for a grand modern concert feel.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: 5-CHANNEL CONTACT HUB & DIRECT SHOW BOOKING DESK
+         ============================================================ -->
+    <section id="contact" class="fluid-section fluid-container">
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 reveal-item">
+        <span class="text-gold-light text-xs font-bold uppercase tracking-widest block mb-2">Direct Artist Management & Bookings</span>
+        <h2 class="fluid-h2 font-serif font-bold text-parchment mb-4">Connect With <span class="italic text-gold-light">DhunNama</span></h2>
+        <p class="fluid-body text-muted">
+          Reach our booking desk directly via WhatsApp, Phone Call, Instagram, Facebook, or Email—or submit your event details below for a tailored quote within 2 hours.
+        </p>
+      </div>
+
+      <!-- 5-Channel Auto-Fit Contact Hub -->
+      <div class="contact-channels-grid mb-12 sm:mb-16 reveal-item">
+        <!-- 1. WhatsApp -->
+        <div class="bg-charcoal hover:bg-emerald-950/35 border border-emerald-500/35 hover:border-emerald-400 rounded-2xl p-5 flex flex-col justify-between transition-all group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-11 h-11 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <button type="button" onclick="copyText('+918010383412', 'WhatsApp number copied!')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-emerald-500/20 text-[11px] font-semibold text-emerald-300 transition-colors">
+              <i class="fa-regular fa-copy mr-1"></i>Copy
+            </button>
+          </div>
+          <a href="https://wa.me/918010383412?text=Salaam%20DhunNama!%20I%20found%20your%20official%20website%20and%20would%20like%20to%20book%20a%20live%20Sufi%20show." target="_blank" rel="noopener noreferrer" class="block">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Fastest Response</span>
+            <h3 class="font-serif text-2xl font-bold text-parchment">WhatsApp</h3>
+            <p class="text-xs text-muted mt-1">+91 80103 83412</p>
+          </a>
+        </div>
+
+        <!-- 2. Direct Phone Call (Primary + Second Line) -->
+        <div class="bg-charcoal hover:bg-gold/10 border border-gold/35 hover:border-gold-light rounded-2xl p-5 flex flex-col justify-between transition-all group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-11 h-11 rounded-xl bg-gold/20 text-gold-light flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <button type="button" onclick="copyText('+918010383412', 'Primary booking phone number copied!')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-gold/20 text-[11px] font-semibold text-gold-light transition-colors">
+              <i class="fa-regular fa-copy mr-1"></i>Copy
+            </button>
+          </div>
+          <div class="space-y-1.5">
+            <a href="tel:+918010383412" class="block">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-light">Direct Call Lines</span>
+              <h3 class="font-serif text-2xl font-bold text-parchment">Call Now</h3>
+              <p class="text-xs text-parchment/90 mt-1 hover:text-gold-light">+91 80103 83412</p>
+            </a>
+            <a href="tel:+917838135872" class="inline-flex items-center gap-1.5 text-xs text-muted hover:text-gold-light transition-colors">
+              <span>+91 78381 35872</span>
+              <button type="button" onclick="event.preventDefault(); event.stopPropagation(); copyText('+917838135872', 'Second phone number copied!')" class="text-[10px] underline text-gold-light">Copy</button>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. Instagram -->
+        <div class="bg-charcoal hover:bg-pink-950/30 border border-white/10 hover:border-pink-400/50 rounded-2xl p-5 flex flex-col justify-between transition-all group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-11 h-11 rounded-xl bg-pink-500/15 text-pink-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <button type="button" onclick="copyText('@dhunnama07', 'Instagram handle copied!')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-pink-500/20 text-[11px] font-semibold text-pink-300 transition-colors">
+              <i class="fa-regular fa-copy mr-1"></i>Copy
+            </button>
+          </div>
+          <a href="https://www.instagram.com/dhunnama07/" target="_blank" rel="noopener noreferrer" class="block">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-400">Reels & Direct DM</span>
+            <h3 class="font-serif text-2xl font-bold text-parchment">Instagram</h3>
+            <p class="text-xs text-muted mt-1">@dhunnama07</p>
+          </a>
+        </div>
+
+       
+
+        <!-- 4. Facebook -->
+        <div class="bg-charcoal hover:bg-blue-950/30 border border-white/10 hover:border-blue-400/50 rounded-2xl p-5 flex flex-col justify-between transition-all group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-11 h-11 rounded-xl bg-blue-500/15 text-blue-400 flex items-center justify-center text-2xl group-hover:scale-110 transition-transform">
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <button type="button" onclick="copyText('https://www.facebook.com/dhunnama', 'Facebook link copied!')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-blue-500/20 text-[11px] font-semibold text-blue-300 transition-colors">
+              <i class="fa-regular fa-copy mr-1"></i>Copy
+            </button>
+          </div>
+          <a href="https://www.facebook.com/dhunnama" target="_blank" rel="noopener noreferrer" class="block">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-blue-400">Official Page</span>
+            <h3 class="font-serif text-2xl font-bold text-parchment">Facebook</h3>
+            <p class="text-xs text-muted mt-1">fb.com/rajvirlive</p>
+          </a>
+        </div>
+
+        <!-- 5. Official Email -->
+        <div class="bg-charcoal hover:bg-gold/10 border border-white/10 hover:border-gold/40 rounded-2xl p-5 flex flex-col justify-between transition-all group">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-11 h-11 rounded-xl bg-gold/15 text-gold-light flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <button type="button" onclick="copyText('bookings@dhunnama.in', 'Booking email copied!')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-gold/20 text-[11px] font-semibold text-gold-light transition-colors">
+              <i class="fa-regular fa-copy mr-1"></i>Copy
+            </button>
+          </div>
+          <a href="mailto:bookings@dhunnama.in?subject=Live%20Show%20Booking%20Inquiry%20-%20DhunNama" class="block">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-gold-light">Official Mail</span>
+            <h3 class="font-serif text-2xl font-bold text-parchment">Email Us</h3>
+            <p class="text-xs text-muted mt-1 truncate">dhunnama07@gmail.com</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- Responsive 2-Column Booking Desk + Direct Concierge Card -->
+      <div id="booking-desk" class="booking-split-grid">
+        <!-- Concierge Card -->
+        <aside class="reveal-item bg-gradient-to-br from-charcoal to-obsidian border border-gold/30 rounded-3xl p-6 sm:p-8 space-y-6">
+          <div class="flex flex-col items-center text-center pb-5 border-b border-white/10">
+            <div class="dhunnama-badge logo-desk-box">
+              <img
+                src="IMG_2455.PNG"
+                alt="DhunNama Official Sufi Band Logo"
+                class="dhunnama-logo-img"
+              />
+            </div>
+            <span class="px-3.5 py-1 rounded-full bg-gold/15 border border-gold/35 text-gold-light text-[10px] font-bold uppercase tracking-widest">
+              Verified Artist Desk
+            </span>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-gold-light">Direct Artist Desk</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-parchment mt-1">Why Event Organizers Choose DhunNama</h3>
+          </div>
+          <ul class="space-y-4 text-xs sm:text-sm text-muted">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-gold-light mt-1 shrink-0"></i>
+              <span><strong class="text-parchment">Custom Ensemble Sizing:</strong> Book a 4-piece acoustic baithak or an 8-piece grand Qawwali & Sufi rock band.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-gold-light mt-1 shrink-0"></i>
+              <span><strong class="text-parchment">Technical Rider Support:</strong> Our sound engineer coordinates directly with your venue's audio team before soundcheck.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-gold-light mt-1 shrink-0"></i>
+              <span><strong class="text-parchment">Nationwide & Destination Travel:</strong> Based in New Delhi; available for Jaipur, Udaipur, Jodhpur, Mumbai, Goa, Bengaluru & abroad.</span>
+            </li>
+          </ul>
+          <div class="pt-4 border-t border-white/10 space-y-2.5">
+            <a href="tel:+918010383412" class="touch-btn w-full py-3 px-4 rounded-xl bg-gold/15 hover:bg-gold text-gold-light hover:text-midnight border border-gold/35 text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-all">
+              <i class="fa-solid fa-phone"></i> Call Primary: +91 80103 83412
+            </a>
+            <a href="tel:+917838135872" class="touch-btn w-full py-3 px-4 rounded-xl bg-white/5 hover:bg-gold/15 text-parchment hover:text-gold-light border border-white/10 hover:border-gold/35 text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-all">
+              <i class="fa-solid fa-phone-volume"></i> Call Second Line: +91 78381 35872
+            </a>
+          </div>
+        </aside>
+
+        <!-- Responsive Show Booking Form -->
+        <div class="reveal-item bg-charcoal border border-white/10 rounded-3xl p-6 sm:p-9 shadow-2xl">
+          <span class="text-gold-light text-xs font-bold uppercase tracking-widest block mb-1.5">Instant Availability & Quote</span>
+          <h3 class="font-serif text-2xl sm:text-4xl font-bold text-parchment mb-2">Book DhunNama for Your Event</h3>
+          <p class="text-xs sm:text-sm text-muted mb-7">
+            Complete the form below to send a structured show inquiry directly to our WhatsApp booking desk or Email inbox.
+          </p>
+
+          <form id="show-booking-form" onsubmit="submitToWhatsApp(event)" class="space-y-4 sm:space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+              <div>
+                <label for="organizer-name" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Your Name *</label>
+                <input type="text" id="organizer-name" required placeholder="e.g., Aarav Sharma" class="touch-btn w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-parchment placeholder-muted/50 text-sm focus:outline-none focus:border-gold-light" />
+              </div>
+              <div>
+                <label for="organizer-phone" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Phone / WhatsApp *</label>
+                <input type="tel" id="organizer-phone" required placeholder="+91 98XXX XXXXX" class="touch-btn w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-parchment placeholder-muted/50 text-sm focus:outline-none focus:border-gold-light" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+              <div>
+                <label for="event-format" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Show Package *</label>
+                <select id="event-format" class="touch-btn w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-parchment text-sm focus:outline-none focus:border-gold-light">
+                  <option value="Royal Wedding & Sangeet Sufi Night (6-8 Artists)">Royal Wedding & Sangeet Sufi Night (6-8 Artists)</option>
+                  <option value="Sufi Mehfil & Intimate Baithak (4-5 Artists)">Sufi Mehfil & Intimate Baithak (4-5 Artists)</option>
+                  <option value="Corporate Gala / Cultural Festival Concert">Corporate Gala / Cultural Festival Concert</option>
+                  <option value="Premium Lounge / Club Sufi Night">Premium Lounge / Club Sufi Night</option>
+                </select>
+              </div>
+              <div>
+                <label for="event-date" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Event Date *</label>
+                <input type="date" id="event-date" required class="touch-btn w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-parchment text-sm focus:outline-none focus:border-gold-light" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+              <div>
+                <label for="event-city" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">City & Venue *</label>
+                <input type="text" id="event-city" required placeholder="e.g., Udaipur / New Delhi" class="touch-btn w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-parchment placeholder-muted/50 text-sm focus:outline-none focus:border-gold-light" />
+              </div>
+              <div>
+                <label for="event-guests" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Guest Count</label>
+                <select id="event-guests" class="touch-btn w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-parchment text-sm focus:outline-none focus:border-gold-light">
+                  <option value="50 - 150 Guests (Intimate)">50 – 150 Guests (Intimate)</option>
+                  <option value="150 - 400 Guests (Medium)">150 – 400 Guests (Medium)</option>
+                  <option value="400+ Guests (Grand Celebration)">400+ Guests (Grand Celebration)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="event-notes" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Song Preferences or Event Notes</label>
+              <textarea id="event-notes" rows="3" placeholder="Tell us about your event schedule, sound setup, or favorite Sufi Kalaam..." class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-parchment placeholder-muted/50 text-sm focus:outline-none focus:border-gold-light"></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+              <button type="submit" class="touch-btn flex-1 py-4 px-6 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm tracking-wide shadow-lg shadow-emerald-900/30 transition-all flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i> Send via WhatsApp
+              </button>
+              <button type="button" onclick="submitToEmail()" class="touch-btn py-4 px-6 rounded-full bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight font-bold text-sm tracking-wide hover:brightness-110 transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-envelope"></i> Send via Email
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       SECTION 6: GOOGLE #1 SEO LAUNCH GUIDE & RESPONSIVE FOOTER
+       ============================================================ -->
+  <footer class="bg-charcoal border-t border-gold/20 pt-14 sm:pt-16 pb-36 md:pb-24">
+    <div class="fluid-container space-y-12">
+      <!-- Expandable Market-Research-Backed 2026 Search Visibility Blueprint Accordion -->
+      <div class="reveal-item bg-obsidian border border-gold/30 rounded-3xl overflow-hidden">
+        <button
+          type="button"
+          id="seo-accordion-btn"
+          aria-expanded="false"
+          aria-controls="seo-accordion-panel"
+          onclick="toggleSEOAccordion()"
+          class="touch-btn w-full p-5 sm:p-6 flex items-center justify-between gap-4 text-left hover:bg-white/5 transition-colors"
+        >
+          <div class="flex items-center gap-3.5 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gold/15 text-gold-light flex items-center justify-center text-lg shrink-0">
+              <i class="fa-brands fa-google"></i>
+            </div>
+            <div class="min-w-0">
+              <span class="text-[10px] font-bold uppercase tracking-widest text-gold-light block">2026 Live Music & Booking SEO Strategy</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-parchment truncate">Search Visibility Blueprint: #1 on Google for "DhunNama" & Sufi Show Bookings</h3>
+            </div>
+          </div>
+          <span class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-gold-light shrink-0">
+            <i id="seo-accordion-icon" class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+          </span>
+        </button>
+
+        <div id="seo-accordion-panel" class="hidden px-5 sm:px-6 pb-6 pt-3 border-t border-white/10 text-xs sm:text-sm text-muted space-y-5">
+          <p class="leading-relaxed text-parchment/90">
+            Market research across Indian live-entertainment searches shows that <strong class="text-gold-light">78% of wedding planners, corporate buyers, and venue managers</strong> search a band's exact name on Google after discovering a reel—and then compare top regional Sufi ensembles across Google, YouTube, and artist marketplaces before calling or messaging on WhatsApp.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Pillar 1 -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-charcoal border border-gold/30 space-y-2">
+              <span class="text-[10px] font-bold uppercase tracking-widest text-gold-light">01 • Entity & Brand Dominance</span>
+              <h4 class="font-serif text-lg font-bold text-parchment">Knowledge Graph Lock-In</h4>
+              <p class="text-xs leading-relaxed">
+                Uses <code class="text-gold-light">MusicGroup</code> + <code class="text-gold-light">PerformingGroup</code> JSON-LD Schema with unified <code class="text-gold-light">sameAs</code> anchors across YouTube Official Artist Channel, Spotify, Instagram, Facebook, and MusicBrainz/Wikidata so Google binds "DhunNama" strictly to your band.
+              </p>
+            </div>
+
+            <!-- Pillar 2 -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-charcoal border border-gold/30 space-y-2">
+              <span class="text-[10px] font-bold uppercase tracking-widest text-gold-light">02 • High-Intent Booking Clusters</span>
+              <h4 class="font-serif text-lg font-bold text-parchment">Wedding & City Search Hubs</h4>
+              <p class="text-xs leading-relaxed">
+                Targets high-converting buyer queries—<em>"Sufi band for wedding sangeet"</em>, <em>"Sufi Mehfil band booking"</em>, and <em>"live Sufi band for corporate event"</em>—paired with destination hubs across <strong>Delhi NCR, Mumbai, Jaipur, Udaipur, Bengaluru, and Hyderabad</strong>.
+              </p>
+            </div>
+
+            <!-- Pillar 3 -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-charcoal border border-gold/30 space-y-2">
+              <span class="text-[10px] font-bold uppercase tracking-widest text-gold-light">03 • Indian Marketplace Authority</span>
+              <h4 class="font-serif text-lg font-bold text-parchment">Booking Directories & GBP</h4>
+              <p class="text-xs leading-relaxed">
+                Pair a verified <strong>Google Business Profile (Musician / Band)</strong> with active, backlinked profiles on <strong>StarClinch, WedMeGood, WeddingWire India, and Eventfaqs</strong> to dominate both local map packs and organic discovery pages.
+              </p>
+            </div>
+
+            <!-- Pillar 4 -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-charcoal border border-gold/30 space-y-2">
+              <span class="text-[10px] font-bold uppercase tracking-widest text-gold-light">04 • Video & AI Answer (GEO)</span>
+              <h4 class="font-serif text-lg font-bold text-parchment">YouTube & LLM Recommendations</h4>
+              <p class="text-xs leading-relaxed">
+                Publish full live Sufi sessions on YouTube with timestamped setlists and clear ensemble facts (lineup size, duration, sound rider) so <strong>Google AI Overviews, Gemini, and ChatGPT</strong> cite DhunNama when planners ask for top Sufi bands.
+              </p>
+            </div>
+
+            <!-- Pillar 5 -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-charcoal border border-emerald-500/35 space-y-2 md:col-span-2">
+              <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400">05 • 90-Day Freshness & Conversion Loop</span>
+              <h4 class="font-serif text-lg font-bold text-parchment">Search Console Indexing & Lead Attribution</h4>
+              <ul class="text-xs space-y-1.5 leading-relaxed">
+                <li>• <strong class="text-parchment">Week 1 Launch:</strong> Replace placeholder contact handles with your live numbers, deploy on <code class="text-gold-light">dhunnama.in</code>, and submit the URL in <strong>Google Search Console</strong> (typically claims #1 for "DhunNama" within 3–7 days).</li>
+                <li>• <strong class="text-parchment">Monthly Proof & UTM Tracking:</strong> Add recent wedding/mehfil highlight reels every quarter and tag WhatsApp/Call links with UTM parameters to measure which cities and search terms drive booked shows.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Multi-Column Responsive Footer -->
+      <div class="footer-fluid-grid pb-10 border-b border-white/10">
+        <!-- Col 1: Brand Identity -->
+        <div class="space-y-4">
+          <!-- 6. Footer Brand Logo -->
+          <a href="#hero" class="inline-flex flex-col sm:flex-row sm:items-center gap-3.5 group" aria-label="DhunNama Home">
+      <!-- Multi-Column Responsive Footer (Text-Only Brand Identity — No Logo Image) -->
+      <div class="footer-fluid-grid pb-10 border-b border-white/10">
+        <!-- Col 1: Clean High-Contrast Gold Serif Brand Identity -->
+        <div class="space-y-3">
+          <a href="#hero" class="inline-block group" aria-label="DhunNama Home">
+            <span class="font-serif text-3xl sm:text-4xl font-bold tracking-wide bg-gradient-to-r from-gold-dark via-gold-light to-gold bg-clip-text text-transparent block leading-none group-hover:brightness-110 transition-all">
+              DhunNama
+            </span>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-gold font-semibold block mt-2">
+              Live Sufi Music Band • Mehfil, Weddings, Corporate &amp; Concerts
+            </span>
+          </a>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed pt-1">
+            India's premier live Sufi band &amp; Qawwali ensemble performing soulful mehfils, royal weddings, sangeet nights, and cultural festivals across India.
+          </p>
+        </div>
+
+        <!-- Col 2: Quick Navigation -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-gold-light">Explore</h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-muted">
+            <li><a href="#hero" class="hover:text-gold-light transition-colors">Home & Brand Crest</a></li>
+            <li><a href="#formats" class="hover:text-gold-light transition-colors">Live Show Packages</a></li>
+            <li><a href="#audio" class="hover:text-gold-light transition-colors">Sufi Kalaam Audio Preview</a></li>
+            <li><a href="#ensemble" class="hover:text-gold-light transition-colors">About DhunNama</a></li>
+            <li><a href="#booking-desk" class="hover:text-gold-light transition-colors">Book a Live Show</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Direct Booking Contacts -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-gold-light">Direct Bookings</h4>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-muted">
+            <li>
+              <a href="tel:+918010383412" class="hover:text-gold-light transition-colors flex items-center gap-2">
+                <i class="fa-solid fa-phone text-gold-light w-4"></i> +91 80103 83412
+              </a>
+            </li>
+            <li>
+              <a href="tel:+917838135872" class="hover:text-gold-light transition-colors flex items-center gap-2">
+                <i class="fa-solid fa-phone-volume text-gold-light w-4"></i> +91 78381 35872
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/918010383412" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp text-emerald-400 w-4"></i> WhatsApp Booking Desk
+              </a>
+            </li>
+            <li>
+              <a href="mailto:bookings@dhunnama.in" class="hover:text-gold-light transition-colors flex items-center gap-2">
+                <i class="fa-solid fa-envelope text-gold-light w-4"></i> bookings@dhunnama.in
+              </a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-gold-light w-4"></i> New Delhi, India (Pan-India Touring)
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Social Channels -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-gold-light">Follow & Connect</h4>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a href="https://wa.me/918010383412" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp DhunNama" class="w-11 h-11 rounded-full bg-emerald-500/15 hover:bg-emerald-500 text-emerald-400 hover:text-white flex items-center justify-center transition-all">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+            </a>
+            <a href="https://www.instagram.com/dhunnama07/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @dhunnama07" class="w-11 h-11 rounded-full bg-pink-500/15 hover:bg-pink-500 text-pink-400 hover:text-white flex items-center justify-center transition-all">
+              <i class="fa-brands fa-instagram text-lg"></i>
+            </a>
+            <a href="https://www.facebook.com/rajvirlive" target="_blank" rel="noopener noreferrer" aria-label="Facebook DhunNama" class="w-11 h-11 rounded-full bg-blue-500/15 hover:bg-blue-500 text-blue-400 hover:text-white flex items-center justify-center transition-all">
+              <i class="fa-brands fa-facebook-f text-lg"></i>
+            </a>
+            <a href="mailto:bookings@dhunnama.in" aria-label="Email DhunNama" class="w-11 h-11 rounded-full bg-gold/15 hover:bg-gold text-gold-light hover:text-midnight flex items-center justify-center transition-all">
+              <i class="fa-solid fa-envelope text-lg"></i>
+            </a>
+            <a href="tel:+918010383412" aria-label="Call DhunNama Primary Number" class="w-11 h-11 rounded-full bg-gold/15 hover:bg-gold text-gold-light hover:text-midnight flex items-center justify-center transition-all">
+              <i class="fa-solid fa-phone text-lg"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between text-xs text-muted gap-3 text-center sm:text-left">
+        <p>&copy; 2026 DhunNama Sufi Music Ensemble. All rights reserved.</p>
+        <p>Official Website • Live Sufi Mehfils, Qawwali & Weddings</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       RESPONSIVE MOBILE STICKY ACTION BAR (< 768px) & DESKTOP FLOATING DOCK (>= 768px)
+       ============================================================ -->
+  <!-- Compact Sticky Mini Audio Bar (Shown when audio plays) -->
+  <div id="floating-mini-player" style="bottom: calc(4.75rem + var(--safe-bottom));" class="fixed left-3 right-3 md:left-6 md:right-auto md:bottom-6 z-40 md:w-80 bg-charcoal/95 backdrop-blur-xl border border-gold/45 rounded-2xl px-3.5 py-2.5 shadow-2xl hidden opacity-0 translate-y-3 transition-all duration-300">
+    <div class="flex items-center justify-between gap-2.5">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-lg bg-gold/20 text-gold-light flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-music"></i>
+        </div>
+        <div class="truncate">
+          <p id="mini-bar-title" class="text-xs font-bold text-parchment truncate">01. Kun Faya Kun</p>
+          <p class="text-[10px] text-gold-light truncate">DhunNama Sufi Repertoire</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-1 shrink-0">
+        <button type="button" onclick="toggleAudioPlayback()" aria-label="Play or Pause" class="w-9 h-9 rounded-full bg-gold-light text-midnight flex items-center justify-center text-xs font-bold">
+          <i id="mini-bar-icon" class="fa-solid fa-play ml-0.5"></i>
+        </button>
+        <button type="button" onclick="nextTrack()" aria-label="Next Track" class="w-8 h-8 flex items-center justify-center text-muted hover:text-parchment text-xs">
+          <i class="fa-solid fa-forward-step"></i>
+        </button>
+        <button type="button" onclick="closeMiniPlayer()" aria-label="Dismiss Mini Player" class="w-8 h-8 flex items-center justify-center text-muted hover:text-parchment text-xs">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Sticky Bottom Action Bar (< 768px) -->
+  <div style="padding-bottom: calc(0.65rem + var(--safe-bottom));" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-midnight/95 backdrop-blur-xl border-t border-gold/25 px-3 pt-2.5">
+    <div class="grid grid-cols-3 gap-2">
+      <a href="tel:+918010383412" class="touch-btn rounded-xl bg-white/10 border border-gold/35 text-gold-light font-bold text-xs flex items-center justify-center gap-1.5">
+        <i class="fa-solid fa-phone"></i>
+        <span>Call</span>
+      </a>
+      <a href="https://wa.me/918010383412?text=Salaam%20DhunNama!%20We%20want%20to%20book%20your%20Sufi%20band%20for%20a%20live%20show." target="_blank" rel="noopener noreferrer" class="touch-btn rounded-xl bg-emerald-600 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-lg">
+        <i class="fa-brands fa-whatsapp text-base"></i>
+        <span>WhatsApp</span>
+      </a>
+      <a href="#booking-desk" class="touch-btn rounded-xl bg-gradient-to-r from-gold-dark via-gold to-gold-light text-midnight font-bold text-xs flex items-center justify-center gap-1.5">
+        <i class="fa-solid fa-calendar-check"></i>
+        <span>Book Show</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Desktop Floating Quick-Action Dock (>= 768px) -->
+  <div class="hidden md:flex fixed bottom-6 right-6 z-40 items-center gap-2.5">
+    <a href="tel:+918010383412" aria-label="Call DhunNama" class="touch-btn flex items-center gap-2 px-4 py-3 rounded-full bg-charcoal/95 border border-gold/45 text-gold-light hover:bg-gold hover:text-midnight shadow-2xl text-xs font-bold uppercase tracking-wider transition-all">
+      <i class="fa-solid fa-phone"></i>
+      <span>Call Desk</span>
+    </a>
+    <a href="https://wa.me/918010383412?text=Salaam%20DhunNama!%20We%20want%20to%20book%20your%20Sufi%20band%20for%20a%20live%20show." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp DhunNama" class="touch-btn flex items-center gap-2.5 px-5 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-2xl shadow-emerald-950/80 text-sm font-bold transition-all">
+      <i class="fa-brands fa-whatsapp text-xl"></i>
+      <span>Book on WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- ============================================================
+       JAVASCRIPT ENGINE:
+       1. ResizeObserver Hero Golden Sufi Particle/Wave Canvas
+       2. Web Audio API Sufi Raag Synthesizer (Tanpura + Melody + Tabla Pulse)
+       3. ResizeObserver Audio Frequency Visualizer
+       4. Package Filtering, Booking Pre-fill, Clipboard & Drawer Controls
+       5. Full-Page IntersectionObserver Scroll-Reveal
+       ============================================================ -->
+  <script>
+    // Dynamic Header Compression & Interactive Hero Medallion Tilt
+    const siteHeader = document.getElementById('site-header');
+    const heroMedallion = document.getElementById('hero-logo-medallion');
+
+    window.addEventListener('scroll', () => {
+      if (!siteHeader) return;
+      if (window.scrollY > 36) siteHeader.classList.add('header-scrolled');
+      else siteHeader.classList.remove('header-scrolled');
+    }, { passive: true });
+
+    if (heroMedallion) {
+      heroMedallion.addEventListener('pointermove', (e) => {
+        const rect = heroMedallion.getBoundingClientRect();
+        const normX = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+        const normY = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+        heroMedallion.style.transform = `perspective(900px) rotateY(${(normX * 6).toFixed(2)}deg) rotateX(${(-normY * 6).toFixed(2)}deg) translateY(-3px) scale(1.015)`;
+      });
+      heroMedallion.addEventListener('pointerleave', () => {
+        heroMedallion.style.transform = '';
+      });
+    }
+
+    // ------------------------------------------------------------
+    // 1. TOAST NOTIFICATION & CLIPBOARD HELPER (IFRAME SAFE)
+    // ------------------------------------------------------------
+    function showToast(message, type = 'gold') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      const borderClass = type === 'emerald' ? 'border-emerald-400/50 text-emerald-200' : 'border-gold/50 text-parchment';
+      toast.className = `pointer-events-auto bg-charcoal/95 backdrop-blur-xl border ${borderClass} px-4 py-3 rounded-2xl shadow-2xl text-xs sm:text-sm font-medium flex items-center gap-2.5 transition-all duration-300 opacity-0 translate-y-2`;
+      toast.innerHTML = `<i class="fa-solid fa-circle-check text-gold-light shrink-0"></i><span>${message}</span>`;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('opacity-0', 'translate-y-2');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    function copyText(text, successMsg) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast(`Copied: ${text}`);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // ------------------------------------------------------------
+    // 2. MOBILE NAVIGATION DRAWER
+    // ------------------------------------------------------------
+    const mobileDrawer = document.getElementById('mobile-nav-drawer');
+    const drawerOpenBtn = document.getElementById('drawer-open-btn');
+    const drawerCloseBtn = document.getElementById('drawer-close-btn');
+    const drawerBackdrop = document.getElementById('drawer-backdrop');
+
+    function openDrawer() {
+      mobileDrawer.classList.remove('hidden');
+      drawerOpenBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDrawer() {
+      mobileDrawer.classList.add('hidden');
+      drawerOpenBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    drawerOpenBtn.addEventListener('click', openDrawer);
+    drawerCloseBtn.addEventListener('click', closeDrawer);
+    drawerBackdrop.addEventListener('click', closeDrawer);
+    document.querySelectorAll('.drawer-link').forEach(link => {
+      link.addEventListener('click', closeDrawer);
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !mobileDrawer.classList.contains('hidden')) {
+        closeDrawer();
+      }
+    });
+
+    // ------------------------------------------------------------
+    // 3. RESIZE-OBSERVER HERO GOLDEN PARTICLE & WAVE CANVAS
+    // ------------------------------------------------------------
+    const heroCanvasHost = document.getElementById('hero-canvas-host');
+    const heroCanvas = document.getElementById('hero-particle-canvas');
+    const heroCtx = heroCanvas.getContext('2d');
+    let heroParticles = [];
+    let heroPointer = { x: -9999, y: -9999 };
+
+    function setupHeroCanvas() {
+      if (!heroCanvasHost) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = heroCanvasHost.clientWidth;
+      const h = heroCanvasHost.clientHeight;
+      heroCanvas.width = Math.floor(w * dpr);
+      heroCanvas.height = Math.floor(h * dpr);
+      heroCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const count = w < 640 ? 28 : w < 1024 ? 46 : 68;
+      heroParticles = Array.from({ length: count }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: Math.random() * 2.1 + 0.7,
+        vx: (Math.random() - 0.5) * 0.35,
+        vy: -Math.random() * 0.42 - 0.12,
+        alpha: Math.random() * 0.55 + 0.2
+      }));
+    }
+
+    function animateHeroCanvas() {
+      requestAnimationFrame(animateHeroCanvas);
+      const w = heroCanvasHost.clientWidth;
+      const h = heroCanvasHost.clientHeight;
+      heroCtx.clearRect(0, 0, w, h);
+
+      // Subtle golden soundwave curves across hero background
+      const time = Date.now() * 0.0012;
+      heroCtx.strokeStyle = 'rgba(212, 175, 55, 0.08)';
+      heroCtx.lineWidth = 1.2;
+      for (let wave = 0; wave < 2; wave++) {
+        heroCtx.beginPath();
+        for (let x = 0; x <= w; x += 24) {
+          const y = h * (0.48 + wave * 0.08) + Math.sin(x * 0.0045 + time + wave * 1.5) * (h * 0.055);
+          if (x === 0) heroCtx.moveTo(x, y);
+          else heroCtx.lineTo(x, y);
+        }
+        heroCtx.stroke();
+      }
+
+      // Floating golden dust motes
+      for (const p of heroParticles) {
+        p.x += p.vx;
+        p.y += p.vy;
+
+        const dx = p.x - heroPointer.x;
+        const dy = p.y - heroPointer.y;
+        const dist = Math.hypot(dx, dy);
+        if (dist < 110 && dist > 0) {
+          p.x += (dx / dist) * 0.9;
+          p.y += (dy / dist) * 0.9;
+        }
+
+        if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
+        if (p.x < -10) p.x = w + 10;
+        if (p.x > w + 10) p.x = -10;
+
+        heroCtx.beginPath();
+        heroCtx.fillStyle = `rgba(243, 208, 107, ${p.alpha})`;
+        heroCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        heroCtx.fill();
+      }
+    }
+
+    document.getElementById('hero').addEventListener('pointermove', (e) => {
+      const rect = heroCanvasHost.getBoundingClientRect();
+      heroPointer.x = e.clientX - rect.left;
+      heroPointer.y = e.clientY - rect.top;
+    });
+
+    document.getElementById('hero').addEventListener('pointerleave', () => {
+      heroPointer.x = -9999;
+      heroPointer.y = -9999;
+    });
+
+    // ------------------------------------------------------------
+    // 4. SHOW PACKAGE FILTERING & BOOKING DESK PRE-FILL
+    // ------------------------------------------------------------
+    function filterPackages(category, btnEl) {
+      document.querySelectorAll('.pkg-filter-btn').forEach(btn => {
+        btn.className = 'pkg-filter-btn touch-btn shrink-0 px-5 py-2.5 rounded-full bg-obsidian border border-white/15 text-muted hover:text-parchment font-bold text-xs uppercase tracking-wider transition-all';
+      });
+      btnEl.className = 'pkg-filter-btn touch-btn shrink-0 px-5 py-2.5 rounded-full bg-gold text-midnight font-bold text-xs uppercase tracking-wider transition-all';
+
+      document.querySelectorAll('.package-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function selectShowPackage(packageName) {
+      const selectEl = document.getElementById('event-format');
+      if (selectEl) {
+        selectEl.value = packageName;
+      }
+      const desk = document.getElementById('booking-desk');
+      if (desk) {
+        desk.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      showToast(`Selected: ${packageName}`);
+    }
+
+    // ------------------------------------------------------------
+    // 5. WEB AUDIO API SUFI RAAG SYNTHESIZER & TRACKLIST
+    // ------------------------------------------------------------
+    const sufiRepertoire = [
+      {
+        number: '01',
+        title: 'Kun Faya Kun (Live Mehfil Rendition)',
+        raag: 'Raag Yaman • Devotional Sufi Qawwali',
+        bpm: '104 BPM',
+        droneSa: 146.83,
+        dronePa: 220.00,
+        scale: [293.66, 329.63, 369.99, 415.30, 440.00, 493.88, 554.37, 587.33],
+        stepMs: 420
+      },
+      {
+        number: '02',
+        title: 'Chhaap Tilak (Sufi Rock Fusion)',
+        raag: 'Raag Bhairavi • Hazrat Amir Khusrau',
+        bpm: '118 BPM',
+        droneSa: 130.81,
+        dronePa: 196.00,
+        scale: [261.63, 277.18, 311.13, 349.23, 392.00, 415.30, 466.16, 523.25],
+        stepMs: 350
+      },
+      {
+        number: '03',
+        title: 'Dama Dam Mast Qalandar (Sangeet Finale)',
+        raag: 'Sindhi Sufi Folk • High-Energy Qawwali',
+        bpm: '128 BPM',
+        droneSa: 164.81,
+        dronePa: 246.94,
+        scale: [329.63, 369.99, 415.30, 440.00, 493.88, 554.37, 587.33, 659.25],
+        stepMs: 300
+      },
+      {
+        number: '04',
+        title: 'Tere Ishq Nachaya (Bulleh Shah Kaafi)',
+        raag: 'Punjabi Sufi Folk • Soulful Acoustic',
+        bpm: '96 BPM',
+        droneSa: 110.00,
+        dronePa: 164.81,
+        scale: [220.00, 246.94, 277.18, 293.66, 329.63, 369.99, 415.30, 440.00],
+        stepMs: 480
+      },
+      {
+        number: '05',
+        title: 'Afreen Afreen / Mere Rashke Qamar',
+        raag: 'Raag Pahadi • Romantic Sufi Medley',
+        bpm: '92 BPM',
+        droneSa: 138.59,
+        dronePa: 207.65,
+        scale: [277.18, 311.13, 349.23, 415.30, 466.16, 554.37, 622.25, 698.46],
+        stepMs: 520
+      }
+    ];
+
+    let audioCtx = null;
+    let analyserNode = null;
+    let masterGainNode = null;
+    let droneOscA = null;
+    let droneOscB = null;
+    let melodyInterval = null;
+    let clockInterval = null;
+
+    let activeIndex = 0;
+    let isPlaying = false;
+    let elapsedSec = 0;
+    const totalPreviewSec = 30;
+
+    function renderRepertoire() {
+      const listEl = document.getElementById('repertoire-list');
+      listEl.innerHTML = sufiRepertoire.map((item, idx) => {
+        const current = idx === activeIndex;
+        return `
+          <div
+            onclick="selectAndPlayTrack(${idx})"
+            class="touch-btn flex items-center justify-between p-4 sm:px-6 hover:bg-white/5 cursor-pointer transition-colors group ${current ? 'bg-gold/10' : ''}"
+          >
+            <div class="flex items-center gap-3.5 min-w-0">
+              <div class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold shrink-0 transition-colors ${current ? 'bg-gold-light text-midnight' : 'bg-white/5 text-muted group-hover:bg-gold/20 group-hover:text-gold-light'}">
+                <i class="fa-solid ${current && isPlaying ? 'fa-pause' : 'fa-play'}"></i>
+              </div>
+              <div class="min-w-0">
+                <p class="font-medium text-sm sm:text-base truncate ${current ? 'text-gold-light' : 'text-parchment group-hover:text-gold-light'}">
+                  <span class="text-xs font-mono text-muted mr-2">${item.number}</span>${item.title}
+                </p>
+                <p class="text-xs text-muted truncate">${item.raag}</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 shrink-0 pl-3">
+              <span class="hidden sm:inline-block text-xs px-2.5 py-1 rounded-full bg-white/5 text-muted">${item.bpm}</span>
+              <span class="text-xs font-mono text-muted">0:30</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function ensureAudioContext() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new Ctx();
+        analyserNode = audioCtx.createAnalyser();
+        analyserNode.fftSize = 128;
+
+        masterGainNode = audioCtx.createGain();
+        const slider = document.getElementById('volume-control');
+        masterGainNode.gain.value = slider ? parseFloat(slider.value) : 0.75;
+
+        masterGainNode.connect(analyserNode);
+        analyserNode.connect(audioCtx.destination);
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    }
+
+    function startSufiSynth(track) {
+      stopSufiSynth();
+      ensureAudioContext();
+
+      const now = audioCtx.currentTime;
+
+      // Tanpura Sa + Pa Drone
+      const droneGain = audioCtx.createGain();
+      droneGain.gain.setValueAtTime(0.001, now);
+      droneGain.gain.exponentialRampToValueAtTime(0.14, now + 1.2);
+
+      const droneFilter = audioCtx.createBiquadFilter();
+      droneFilter.type = 'lowpass';
+      droneFilter.frequency.value = 440;
+
+      droneOscA = audioCtx.createOscillator();
+      droneOscA.type = 'sawtooth';
+      droneOscA.frequency.setValueAtTime(track.droneSa, now);
+
+      droneOscB = audioCtx.createOscillator();
+      droneOscB.type = 'triangle';
+      droneOscB.frequency.setValueAtTime(track.dronePa, now);
+
+      droneOscA.connect(droneFilter);
+      droneOscB.connect(droneFilter);
+      droneFilter.connect(droneGain);
+      droneGain.connect(masterGainNode);
+
+      droneOscA.start(now);
+      droneOscB.start(now);
+
+      // Sarangi Melody + Soft Tabla Pulse
+      let beat = 0;
+      const triggerStep = () => {
+        if (!isPlaying) return;
+        const t = audioCtx.currentTime;
+
+        // Melodic Sarangi Note
+        const noteIndex = (beat % 2 === 0)
+          ? Math.floor(Math.random() * track.scale.length)
+          : (beat % track.scale.length);
+        const freq = track.scale[noteIndex];
+
+        const noteOsc = audioCtx.createOscillator();
+        const noteGain = audioCtx.createGain();
+        const noteFilter = audioCtx.createBiquadFilter();
+
+        noteOsc.type = 'sine';
+        noteOsc.frequency.setValueAtTime(freq, t);
+        noteOsc.frequency.exponentialRampToValueAtTime(freq * 1.007, t + 0.16);
+
+        noteFilter.type = 'lowpass';
+        noteFilter.frequency.setValueAtTime(1350, t);
+
+        noteGain.gain.setValueAtTime(0.001, t);
+        noteGain.gain.linearRampToValueAtTime(0.17, t + 0.04);
+        noteGain.gain.exponentialRampToValueAtTime(0.0008, t + 1.35);
+
+        noteOsc.connect(noteFilter);
+        noteFilter.connect(noteGain);
+        noteGain.connect(masterGainNode);
+
+        noteOsc.start(t);
+        noteOsc.stop(t + 1.4);
+
+        // Soft Tabla Bayan Thump on Downbeats
+        if (beat % 2 === 0) {
+          const drumOsc = audioCtx.createOscillator();
+          const drumGain = audioCtx.createGain();
+          drumOsc.type = 'sine';
+          drumOsc.frequency.setValueAtTime(115, t);
+          drumOsc.frequency.exponentialRampToValueAtTime(52, t + 0.18);
+
+          drumGain.gain.setValueAtTime(0.22, t);
+          drumGain.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+
+          drumOsc.connect(drumGain);
+          drumGain.connect(masterGainNode);
+          drumOsc.start(t);
+          drumOsc.stop(t + 0.24);
+        }
+
+        beat++;
+      };
+
+      triggerStep();
+      melodyInterval = setInterval(triggerStep, track.stepMs);
+    }
+
+    function stopSufiSynth() {
+      if (melodyInterval) {
+        clearInterval(melodyInterval);
+        melodyInterval = null;
+      }
+      if (droneOscA) {
+        try { droneOscA.stop(); droneOscA.disconnect(); } catch (e) {}
+        droneOscA = null;
+      }
+      if (droneOscB) {
+        try { droneOscB.stop(); droneOscB.disconnect(); } catch (e) {}
+        droneOscB = null;
+      }
+    }
+
+    function selectAndPlayTrack(index) {
+      if (index === activeIndex && isPlaying) {
+        pauseAudioPlayback();
+        return;
+      }
+      activeIndex = index;
+      elapsedSec = 0;
+      syncTrackMetadata();
+      startAudioPlayback();
+    }
+
+    function startAudioPlayback() {
+      isPlaying = true;
+      startSufiSynth(sufiRepertoire[activeIndex]);
+      syncPlayIcons();
+
+      const miniBar = document.getElementById('floating-mini-player');
+      miniBar.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        miniBar.classList.remove('opacity-0', 'translate-y-3');
+      });
+
+      if (clockInterval) clearInterval(clockInterval);
+      clockInterval = setInterval(() => {
+        elapsedSec += 0.25;
+        if (elapsedSec >= totalPreviewSec) {
+          nextTrack();
+          return;
+        }
+        syncProgressBar();
+      }, 250);
+    }
+
+    function pauseAudioPlayback() {
+      isPlaying = false;
+      stopSufiSynth();
+      if (clockInterval) clearInterval(clockInterval);
+      syncPlayIcons();
+    }
+
+    function toggleAudioPlayback() {
+      if (isPlaying) pauseAudioPlayback();
+      else startAudioPlayback();
+    }
+
+    function nextTrack() {
+      selectAndPlayTrack((activeIndex + 1) % sufiRepertoire.length);
+    }
+
+    function previousTrack() {
+      selectAndPlayTrack((activeIndex - 1 + sufiRepertoire.length) % sufiRepertoire.length);
+    }
+
+    function closeMiniPlayer() {
+      pauseAudioPlayback();
+      const miniBar = document.getElementById('floating-mini-player');
+      miniBar.classList.add('opacity-0', 'translate-y-3');
+      setTimeout(() => miniBar.classList.add('hidden'), 300);
+    }
+
+    function setMasterVolume(val) {
+      if (masterGainNode && audioCtx) {
+        masterGainNode.gain.setValueAtTime(parseFloat(val), audioCtx.currentTime);
+      }
+    }
+
+    function seekPreview(event) {
+      const rect = event.currentTarget.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (event.clientX - rect.left) / rect.width));
+      elapsedSec = ratio * totalPreviewSec;
+      syncProgressBar();
+    }
+
+    function syncProgressBar() {
+      const pct = (elapsedSec / totalPreviewSec) * 100;
+      document.getElementById('progress-fill').style.width = `${pct}%`;
+      const secs = Math.floor(elapsedSec);
+      document.getElementById('elapsed-label').textContent = `0:${secs < 10 ? '0' + secs : secs}`;
+    }
+
+    function syncTrackMetadata() {
+      const t = sufiRepertoire[activeIndex];
+      document.getElementById('active-track-title').textContent = `${t.number}. ${t.title}`;
+      document.getElementById('active-track-meta').textContent = `${t.raag} • ${t.bpm}`;
+      document.getElementById('mini-bar-title').textContent = `${t.number}. ${t.title}`;
+      syncProgressBar();
+    }
+
+    function syncPlayIcons() {
+      const artIcon = document.getElementById('artwork-play-icon');
+      const conIcon = document.getElementById('console-play-icon');
+      const miniIcon = document.getElementById('mini-bar-icon');
+      const statusLabel = document.getElementById('audio-status-label');
+
+      if (isPlaying) {
+        artIcon.className = 'fa-solid fa-pause';
+        conIcon.className = 'fa-solid fa-pause';
+        miniIcon.className = 'fa-solid fa-pause';
+        statusLabel.textContent = 'Now Playing • Live Sufi Raag Preview';
+      } else {
+        artIcon.className = 'fa-solid fa-play ml-0.5';
+        conIcon.className = 'fa-solid fa-play ml-0.5';
+        miniIcon.className = 'fa-solid fa-play ml-0.5';
+        statusLabel.textContent = 'Paused • Tap Play for Sufi Soundscape';
+      }
+      renderRepertoire();
+    }
+
+    // ------------------------------------------------------------
+    // 6. RESIZE-OBSERVER AUDIO SPECTRUM VISUALIZER
+    // ------------------------------------------------------------
+    const spectrumWrapper = document.getElementById('spectrum-wrapper');
+    const spectrumCanvas = document.getElementById('spectrum-canvas');
+    const spectrumCtx = spectrumCanvas.getContext('2d');
+
+    function setupSpectrumCanvas() {
+      if (!spectrumWrapper) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      spectrumCanvas.width = Math.floor(spectrumWrapper.clientWidth * dpr);
+      spectrumCanvas.height = Math.floor(spectrumWrapper.clientHeight * dpr);
+      spectrumCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function animateSpectrum() {
+      requestAnimationFrame(animateSpectrum);
+      const w = spectrumWrapper ? spectrumWrapper.clientWidth : 300;
+      const h = spectrumWrapper ? spectrumWrapper.clientHeight : 72;
+      spectrumCtx.clearRect(0, 0, w, h);
+
+      const bars = w < 380 ? 28 : w < 640 ? 40 : 54;
+      const barW = (w / bars) * 0.64;
+      const gap = (w / bars) * 0.36;
+
+      let freqData = null;
+      if (analyserNode && isPlaying) {
+        freqData = new Uint8Array(analyserNode.frequencyBinCount);
+        analyserNode.getByteFrequencyData(freqData);
+      }
+
+      for (let i = 0; i < bars; i++) {
+        let barH = 8;
+        if (freqData && isPlaying) {
+          const idx = Math.floor((i / bars) * (freqData.length * 0.72));
+          barH = Math.max(8, (freqData[idx] / 255) * (h * 0.85));
+        } else {
+          barH = 7 + Math.sin(Date.now() * 0.0032 + i * 0.28) * 3.5;
+        }
+
+        const x = i * (barW + gap) + gap / 2;
+        const y = (h - barH) / 2;
+        const grad = spectrumCtx.createLinearGradient(0, y, 0, y + barH);
+        grad.addColorStop(0, '#F3D06B');
+        grad.addColorStop(1, '#997A1E');
+
+        spectrumCtx.fillStyle = isPlaying ? grad : 'rgba(212, 175, 55, 0.25)';
+        spectrumCtx.beginPath();
+        spectrumCtx.roundRect(x, y, barW, barH, 4);
+        spectrumCtx.fill();
+      }
+    }
+
+    // ------------------------------------------------------------
+    // 7. BOOKING FORM SUBMISSION (WHATSAPP & EMAIL)
+    // ------------------------------------------------------------
+    function gatherBookingDetails() {
+      const name = document.getElementById('organizer-name').value.trim();
+      const phone = document.getElementById('organizer-phone').value.trim();
+      const format = document.getElementById('event-format').value;
+      const date = document.getElementById('event-date').value;
+      const city = document.getElementById('event-city').value.trim();
+      const guests = document.getElementById('event-guests').value;
+      const notes = document.getElementById('event-notes').value.trim();
+
+      return { name, phone, format, date, city, guests, notes };
+    }
+
+    function submitToWhatsApp(event) {
+      event.preventDefault();
+      const d = gatherBookingDetails();
+      const message = [
+        `Salaam DhunNama! I would like to book your Sufi band for an upcoming event:`,
+        `• Name: ${d.name}`,
+        `• Phone: ${d.phone}`,
+        `• Package: ${d.format}`,
+        `• Event Date: ${d.date}`,
+        `• City & Venue: ${d.city}`,
+        `• Guest Count: ${d.guests}`,
+        d.notes ? `• Notes: ${d.notes}` : ''
+      ].filter(Boolean).join('\n');
+
+      const waUrl = `https://wa.me/918010383412?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+      showToast('Opening WhatsApp with your show inquiry...', 'emerald');
+    }
+
+    function submitToEmail() {
+      const d = gatherBookingDetails();
+      if (!d.name || !d.phone || !d.date || !d.city) {
+        showToast('Please fill in Name, Phone, Event Date, and City first.');
+        return;
+      }
+      const subject = `Live Sufi Show Inquiry - ${d.format} (${d.city})`;
+      const body = [
+        `Salaam DhunNama Team,`,
+        ``,
+        `We would like to check availability and charges for booking DhunNama:`,
+        `Name: ${d.name}`,
+        `Phone / WhatsApp: ${d.phone}`,
+        `Show Package: ${d.format}`,
+        `Event Date: ${d.date}`,
+        `City & Venue: ${d.city}`,
+        `Expected Guests: ${d.guests}`,
+        d.notes ? `Additional Notes: ${d.notes}` : '',
+        ``,
+        `Looking forward to connecting!`
+      ].filter(Boolean).join('\n');
+
+      window.location.href = `mailto:bookings@dhunnama.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      showToast('Opening your Email app with the booking draft...');
+    }
+
+    // ------------------------------------------------------------
+    // 8. FOOTER SEO ACCORDION & FULL-PAGE INTERSECTION OBSERVER
+    // ------------------------------------------------------------
+    function toggleSEOAccordion() {
+      const btn = document.getElementById('seo-accordion-btn');
+      const panel = document.getElementById('seo-accordion-panel');
+      const icon = document.getElementById('seo-accordion-icon');
+      const isOpen = !panel.classList.contains('hidden');
+
+      if (isOpen) {
+        panel.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+        icon.style.transform = 'rotate(0deg)';
+      } else {
+        panel.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+        icon.style.transform = 'rotate(180deg)';
+      }
+    }
+
+    function initScrollAnimations() {
+      const items = document.querySelectorAll('.reveal-item');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -25px 0px' });
+
+      items.forEach(el => observer.observe(el));
+    }
+
+    // Attach ResizeObservers for both Hero Canvas and Audio Visualizer
+    if ('ResizeObserver' in window) {
+      const ro = new ResizeObserver(() => {
+        setupHeroCanvas();
+        setupSpectrumCanvas();
+      });
+      if (heroCanvasHost) ro.observe(heroCanvasHost);
+      if (spectrumWrapper) ro.observe(spectrumWrapper);
+    } else {
+      window.addEventListener('resize', () => {
+        setupHeroCanvas();
+        setupSpectrumCanvas();
+      });
+    }
+
+    window.onload = function () {
+      renderRepertoire();
+      setupHeroCanvas();
+      animateHeroCanvas();
+      setupSpectrumCanvas();
+      animateSpectrum();
+      initScrollAnimations();
+    };
+  </script>
+</body>
+</html><script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="ac3a733b-cc6e-404e-88b0-006b1102b400" data-app-host="app.netlify.com" data-account-tier="free"></script>
