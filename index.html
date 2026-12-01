@@ -1867,11 +1867,13 @@
       const phone = document.getElementById('organizer-phone').value.trim();
       const format = document.getElementById('event-format').value;
       const date = document.getElementById('event-date').value;
+      const time = document.getElementById('event-time').value;
+      const budget = document.getElementById('offered-budget').value;
       const city = document.getElementById('event-city').value.trim();
       const guests = document.getElementById('event-guests').value;
       const notes = document.getElementById('event-notes').value.trim();
 
-      return { name, phone, format, date, city, guests, notes };
+      return { name, phone, format, date, time, budget, city, guests, notes };
     }
 
     function submitToWhatsApp(event) {
@@ -1883,6 +1885,8 @@
         `• Phone: ${d.phone}`,
         `• Package: ${d.format}`,
         `• Event Date: ${d.date}`,
+        `• Event Time: ${d.time}`,
+        `• Offered Budget: ₹${d.amount}`,
         `• City & Venue: ${d.city}`,
         `• Guest Count: ${d.guests}`,
         d.notes ? `• Notes: ${d.notes}` : ''
@@ -1908,8 +1912,10 @@
         `Phone / WhatsApp: ${d.phone}`,
         `Show Package: ${d.format}`,
         `Event Date: ${d.date}`,
+        `Event Time: ${d.time}`,
         `City & Venue: ${d.city}`,
         `Expected Guests: ${d.guests}`,
+        `Offered Budget: ₹${d.amount}`,
         d.notes ? `Additional Notes: ${d.notes}` : '',
         ``,
         `Looking forward to connecting!`
