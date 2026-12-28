@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>DhunNama Admin</title>
+<style>
+  :root { --bg:#090807; --card:#12100E; --line:#2a2520; --gold:#D4AF37; --gold-l:#F3D06B; --text:#F7F3EA; --muted:#A8A095; }
+  * { box-sizing:border-box; margin:0; font-family:system-ui,Segoe UI,Arial,sans-serif; }
+  [hidden] { display:none !important; }
+  body { background:var(--bg); color:var(--text); min-height:100vh; padding:20px; }
+  .wrap { max-width:860px; margin:auto; }
+  h1,h2 { font-family:Georgia,serif; color:var(--gold-l); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin-bottom:18px; }
+  label { display:block; font-size:12px; color:var(--muted); margin:12px 0 4px; text-transform:uppercase; letter-spacing:.08em; }
+  input[type=text],input[type=email],input[type=password],input[type=url],textarea { width:100%; padding:11px 12px; border-radius:10px; border:1px solid var(--line); background:#0c0a09; color:var(--text); font-size:15px; }
+  textarea { min-height:80px; resize:vertical; }
+  button { cursor:pointer; border:0; border-radius:10px; padding:10px 18px; font-weight:700; font-size:14px; background:linear-gradient(90deg,#997A1E,var(--gold),var(--gold-l)); color:#090807; }
+  button.ghost { background:transparent; color:var(--gold-l); border:1px solid var(--line); }
+  button.danger { background:#7f1d1d; color:#fff; }
+  .row { display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap; padding:12px 0; border-top:1px solid var(--line); }
+  .row:first-child { border-top:0; }
+  .muted { color:var(--muted); font-size:13px; }
+  .tabs { display:flex; gap:8px; margin:16px 0; }
+  .tabs button { background:transparent; color:var(--muted); border:1px solid var(--line); }
+  .tabs button.active { background:var(--gold); color:#090807; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
+  .msg { margin-top:10px; font-size:14px; }
+  .err { color:#f87171; } .ok { color:#4ade80; }
+  .badge { font-size:11px; padding:2px 8px; border-radius:20px; background:#1f2a1f; color:#4ade80; }
+  .badge.off { background:#2a2520; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><h1>DhunNama Admin</h1><div style="display:flex;gap:8px"><a href="index.html" target="_blank" rel="noopener"><button class="ghost" type="button">View Live Site &#8599;</button></a><button id="logout" class="ghost" hidden>Logout</button></div></div>
+
+  <!-- LOGIN -->
+  <div id="login" class="card" style="max-width:420px;margin:60px auto" hidden>
+    <h2>Admin Login</h2>
+    <form id="login-form">
+      <label for="email">Email</label><input id="email" type="email" required autocomplete="username" />
+      <label for="password">Password</label><input id="password" type="password" required autocomplete="current-password" />
+      <button type="submit" style="margin-top:16px;width:100%">Login</button>
+      <p id="login-msg" class="msg err"></p>
+    </form>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="dash" hidden>
+    <div class="tabs">
+      <button data-tab="vlogs" class="active">Vlogs</button>
+      <button data-tab="inquiries">Booking Inquiries</button>
+    </div>
+
+    <div id="tab-vlogs">
+      <div class="card">
+        <h2 id="vlog-form-title">Naya Vlog Add Karein</h2>
+        <form id="vlog-form">
+          <label for="v-title">Title</label><input id="v-title" type="text" required maxlength="140" />
+          <label for="v-url">Video Link (YouTube / Instagram / Facebook)</label><input id="v-url" type="url" required placeholder="https://youtu.be/..." />
+          <label for="v-desc">Short Description</label><textarea id="v-desc" maxlength="500"></textarea>
+          <label style="display:flex;gap:8px;align-items:center;text-transform:none;letter-spacing:0"><input id="v-pub" type="checkbox" checked /> Published: website par live (band karne par Draft = hidden)</label>
+          <button id="v-submit" type="submit" style="margin-top:14px">Add Vlog</button> <button id="v-cancel" type="button" class="ghost" style="margin-top:14px" hidden>Cancel Edit</button>
+          <p id="vlog-msg" class="msg"></p>
+        </form>
+      </div>
+      <div class="card"><h2>Saare Vlogs</h2><div id="vlog-list"><p class="muted">Loading...</p></div></div>
+    </div>
+
+    <div id="tab-inquiries" hidden>
+      <div class="card"><div class="top"><h2>Booking Inquiries</h2><button id="csv-btn" type="button">Download Excel (CSV)</button></div><div id="inq-list"><p class="muted">Loading...</p></div></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = t => String(t == null ? '' : t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cfg = window.DHUNNAMA_CONFIG || {};
+if (!cfg.SUPABASE_URL || cfg.SUPABASE_URL.includes('YOUR-')) {
+  document.body.innerHTML = '<p style="padding:40px;color:#f87171">config.js me Supabase URL aur anon key daalna baaki hai.</p>';
+  throw new Error('config missing');
+}
+const sb = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_ANON_KEY);
+
+function show(loggedIn) {
+  $('login').hidden = loggedIn; $('dash').hidden = !loggedIn; $('logout').hidden = !loggedIn;
+  if (loggedIn) { loadVlogs(); loadInquiries(); }
+}
+sb.auth.getSession().then(({ data }) => show(!!data.session));
+sb.auth.onAuthStateChange((evt, session) => { if (evt === 'SIGNED_IN' || evt === 'SIGNED_OUT') show(!!session); });
+
+$('login-form').addEventListener('submit', async e => {
+  e.preventDefault(); $('login-msg').textContent = '';
+  const { error } = await sb.auth.signInWithPassword({ email: $('email').value.trim(), password: $('password').value });
+  if (error) $('login-msg').textContent = 'Login fail: ' + error.message;
+});
+$('logout').addEventListener('click', () => sb.auth.signOut());
+
+document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('active', x === b));
+  $('tab-vlogs').hidden = b.dataset.tab !== 'vlogs';
+  $('tab-inquiries').hidden = b.dataset.tab !== 'inquiries';
+}));
+
+// ---- Vlogs ----
+let vlogs = [], editingId = null;
+async function loadVlogs() {
+  const { data, error } = await sb.from('vlogs').select('*').order('created_at', { ascending: false });
+  if (error) { $('vlog-list').innerHTML = '<p class="err">' + esc(error.message) + '</p>'; return; }
+  vlogs = data;
+  $('vlog-list').innerHTML = data.length ? data.map(v => `
+    <div class="row">
+      <div style="min-width:0;flex:1">
+        <strong>${esc(v.title)}</strong> <span class="badge ${v.published ? '' : 'off'}">${v.published ? 'Live' : 'Draft'}</span>
+        <div class="muted" style="word-break:break-all">${esc(v.video_url)}</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="ghost" data-edit="${v.id}">Edit</button>
+        <button class="ghost" data-toggle="${v.id}" data-pub="${v.published}">${v.published ? 'Unpublish' : 'Publish'}</button>
+        <button class="danger" data-del="${v.id}">Delete</button>
+      </div>
+    </div>`).join('') : '<p class="muted">Abhi koi vlog nahi hai.</p>';
+}
+function resetForm() {
+  editingId = null; $('vlog-form').reset(); $('v-pub').checked = true;
+  $('vlog-form-title').textContent = 'Naya Vlog Add Karein'; $('v-submit').textContent = 'Add Vlog'; $('v-cancel').hidden = true;
+}
+$('v-cancel').addEventListener('click', () => { resetForm(); $('vlog-msg').textContent = ''; });
+$('vlog-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const row = { title: $('v-title').value.trim(), video_url: $('v-url').value.trim(), description: $('v-desc').value.trim(), published: $('v-pub').checked };
+  const { error } = editingId ? await sb.from('vlogs').update(row).eq('id', editingId) : await sb.from('vlogs').insert(row);
+  $('vlog-msg').className = 'msg ' + (error ? 'err' : 'ok');
+  $('vlog-msg').textContent = error ? error.message : (row.published ? 'Save ho gaya - website par live hai!' : 'Draft me save hua - website par nahi dikhega.');
+  if (!error) { resetForm(); loadVlogs(); }
+});
+$('vlog-list').addEventListener('click', async e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.edit) {
+    const v = vlogs.find(x => x.id === t.dataset.edit); if (!v) return;
+    editingId = v.id; $('v-title').value = v.title; $('v-url').value = v.video_url; $('v-desc').value = v.description || ''; $('v-pub').checked = v.published;
+    $('vlog-form-title').textContent = 'Vlog Edit Karein'; $('v-submit').textContent = 'Save Changes'; $('v-cancel').hidden = false;
+    window.scrollTo({ top: 0, behavior: 'smooth' }); return;
+  }
+  if (t.dataset.del) { if (!confirm('Is vlog ko delete karein?')) return; await sb.from('vlogs').delete().eq('id', t.dataset.del); }
+  if (t.dataset.toggle) { await sb.from('vlogs').update({ published: t.dataset.pub !== 'true' }).eq('id', t.dataset.toggle); }
+  loadVlogs();
+});
+
+// ---- Inquiries ----
+let inquiries = [];
+const waLink = p => { let n = String(p || '').replace(/\D/g, ''); if (n.length === 10) n = '91' + n; return n ? 'https://wa.me/' + n : '#'; };
+async function loadInquiries() {
+  const { data, error } = await sb.from('inquiries').select('*').order('created_at', { ascending: false });
+  if (error) { $('inq-list').innerHTML = '<p class="err">' + esc(error.message) + '</p>'; return; }
+  inquiries = data;
+  $('inq-list').innerHTML = data.length ? data.map(q => `
+    <div class="row">
+      <div style="flex:1;min-width:220px">
+        <strong>${esc(q.name)}</strong> &middot; <a href="tel:${esc(q.phone)}" style="color:var(--gold-l)">${esc(q.phone)}</a>
+        <div class="muted">${esc(q.package)} | ${esc(q.event_date)} ${esc(q.event_time)} | ${esc(q.city)} | Guests: ${esc(q.guests)} | Budget: &#8377;${esc(q.budget)}</div>
+        ${q.notes ? '<div class="muted">Note: ' + esc(q.notes) + '</div>' : ''}
+        <div class="muted">Received: ${new Date(q.created_at).toLocaleString()}</div>
+      </div>
+      <div style="display:flex;gap:8px">
+        <a href="${esc(waLink(q.phone))}" target="_blank" rel="noopener"><button class="ghost" type="button">WhatsApp</button></a>
+        <button class="danger" data-delq="${q.id}">Delete</button>
+      </div>
+    </div>`).join('') : '<p class="muted">Abhi koi inquiry nahi aayi.</p>';
+}
+$('inq-list').addEventListener('click', async e => {
+  const t = e.target.closest('[data-delq]'); if (!t) return;
+  if (!confirm('Is inquiry ko delete karein?')) return;
+  await sb.from('inquiries').delete().eq('id', t.dataset.delq); loadInquiries();
+});
+$('csv-btn').addEventListener('click', () => {
+  const cols = ['created_at','name','phone','package','event_date','event_time','city','guests','budget','notes'];
+  const safe = v => { v = String(v == null ? '' : v); return /^[=@]|^[+\-](?!\d)/.test(v) ? "'" + v : v; };
+  const q = v => '"' + safe(v).replace(/"/g, '""') + '"';
+  const csv = '\ufeff' + [cols.join(',')].concat(inquiries.map(r => cols.map(c => q(r[c])).join(','))).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+  a.download = 'dhunnama-inquiries.csv'; a.click(); URL.revokeObjectURL(a.href);
+});
+</script>
+</body>
+</html>
